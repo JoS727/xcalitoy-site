@@ -21,99 +21,80 @@ export const lyricAlbums: LyricAlbum[] = [
         title: `Lioness`,
         slug: `lioness-mp3`,
         soundcloud: `https://soundcloud.com/calitoy/lioness-mp3`,
-        lyrics: `You were the map that I never had
-If there’s a void in a crowded room
-I learned to find happiness for two
-By first finding it for one
+        lyrics: `You are the map I never had, the fierce quiet in a crowd of rain. I learned to find happiness for two, and then I went and broke it for one.
 
-All of a sudden, I learned to laugh without a crutch
-Go to the quiet room of steady bones so I could bring you touch
-
-When night pulls in, it’s like a tide
-And I try to take the sway
-And juggle the hostels with the garroms like doors that never fray
-
-They’d thank me for the warmth I gave for reading by the tent
-A jungle concert breeder named my mom and she peace
-And then I walk through market streets and courts
-Each place in crooked slum
-If it corner held a future where our life might belong
-
-But my suitcase holds your essence like a metal edge in rust
-Travel, pop me how to hold on
-Travel, pop me how to trust
-
-Fly in this, take my hand, the world is wide and wild
-Our bodies far apart, our souls are praying, it’s off the pile
-
+Lioness, I hurt your heart, the world was wide and wild
+And I ran too fast through love, now I'm left alone
 Every new town writes a promise in the sand
-But I am coming home, do you lie in this?
-Understand, I am this
+But I keep washing out the path back to your hand
+Lioness, lioness, I lost the dawn from my hand
 
-I am this, hold the door inside your eye
-Let you recall them all
-A sooner price is key to pocket then
+I met you beneath the thin-lit sky where strangers keep the songs
+Knew then that chasing bits of light would not be right without you along
+So I chased my own shadow till it led me to your door
+I learned to laugh without a crutch, but I still came back unsure
+When night called Xanax like a tide and tried to take the sway
+And jackaled the hostile open-armed like doors that never fray
+They thanked me for the warmth I gave for readings by the tent
+But I was already losing you, and didn’t know what that meant
+I walked through market streets in forts, each place a crooked song
+Every corner held a future where I could still be wrong
+Now my suitcase holds your silence like a metal-edged rust
+Travel taught me how to leave too much, travel taught me how to trust
 
-Mexico keeps me, took you in the east, I go to kin
-You grow like fire in the quiet places
-You chose to stand
-I see your colors, made of patience
-They’re folded into plans
+Lioness, I hurt your heart, the world was wide and wild
+And I ran too fast through love, now I'm left alone
+Every new town writes a promise in the sand
+But I keep washing out the path back to your hand
+Lioness, lioness, I lost the dawn from my hand
 
-You taught me how to anchor
-Even when I’m set to roll
-You see that every shifting road
-Might still be back to home
+I met you for gold of Mombasa sooner, prices bleed the pocket thin
+Mexico keeps me till June, then East I go to Kin
+You grow like fire in the quiet places I should have stayed
+I see your pillars made of patience, and I watch them fade
+You taught me how to anchor even when I'm set to roam
+And I repaid you with a distance that felt too much like home
+I ride the manic weather of changes, of a sudden bend
+But every road I take away from you feels like the end
 
-I rather panic whether it changes, other sudden bends
-But hope is stitched into the hands of every platter that I send
-Wrapped a smile and it’ll keep them happening
-I’m proud of you lying, it’s your smile, it’s like old oak
+Lioness, lioness, keep the map beneath your head
+I'm haunted by the way I left you, by the words I never said
+You move through rooms like sunlight leaving names in smoke
+And I am all the broken things I swore to you I'd hope
+I'm relentless in the ways that love can still become a threat
+I sharpened up my edges till I cut what I regret
+Not asking for a temple nor a vow in carved stone
+Just tell me where I failed you, I can't keep being alone
+Every city paints a hollow life across my window pane
+Tracks of jungle thanked me twice, but still could not wash out the stain
+Styrofoam cups and cards, the concert in the rain
+Inches night for Xanax came and left me with your pain
+I wander, I read faces, I am stranger in the kin
+But every passport stamp just folds me back to where I sinned
+I'm asking for forgiveness, not a seat upon your shore
+I need to be the answer, not the harm I was before
+Time's sand runs through both hands, the clock's not on our side
+So lioness, if you can, don't let me die by pride
 
-You move the rules like sunlight, leave names and smoke
-I’m a lightless in the ways that love is not a threat of vow
-I sharpened up my edges till I’m ready to vow
-
-I’m not asking for a temple nor a vow in Carcstone
-Just tell me where I fit, I can’t keep being alone
-
-Every city paints a cookie life across my window pane
-Checker’s jungle thank each white, still like bomb for all my pain
-Styrofoam comes in cars, the concert in the rain
-Exist nights were Santa Claus came and tried to numb the train
-
-I wonder how it faces, I’m exchangers in the kin
-But every passport stamp just folds me back to whack
-I’m asking for a promise, not a seat upon your shore
-I need to be the answer, not a maybe anymore
-
-Time’s sand runs in both hands, the clock’s not on our side
-So lie in this, be certain, let me enter, let me die try
-
-You are the map in more than light and light
-
-Max St. Croke keeps me till June, then East I’d go to King
-You grow like fire in the quiet places, you chose to stand
-I see your pillars, made of patience, paint, we’re folded in a plan
-
-She taught me how to make her dream loud
-So I try to roam to see that every shaking road
-Might still be back to home
-
-I’ll ride the manic lever, it changes
-On the sun, fans, my home is stitched into the hands
-Of every letter that I send
-
-I’ll press and fire this, keep the map beneath your wrist
-
-You are more than that and more than mine and mine
-You are more than that and more than mine and miles
-
-And by the miles
-
-You are more than mine
-You are more than mine
-You are more than mine`,
+You are more than map and more than mile than mile
+Mexico keeps me till June, then East I go to Kin
+You grow like fire in the quiet places I should have stayed
+I see your pillars made of patience, and I watch them fade
+You taught me how to anchor even when I'm set to roam
+And I repaid you with a distance that felt too much like home
+I ride the manic weather of changes, of a sudden bend
+But every road I take away from you feels like the end
+Lioness, lioness, keep the map beneath your head
+You are more than map and more than mile than mile
+Than mile than mile
+Than mile than mile
+You are more than map and more than mile than mile
+Than mile than mile
+You are more than map and more than mile than mile
+Than mile than mile
+Than mile than mile
+You are more than map and more than mile than mile
+Than mile than mile`,
       },
       {
         title: `Kill Me Now`,
