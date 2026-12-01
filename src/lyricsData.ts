@@ -1443,8 +1443,7 @@ you have been reductive
 Change is near
 regardless
 lets do it
-without fear
-￼`,
+without fear`,
       },
       {
         title: `Love`,
@@ -2291,8 +2290,7 @@ I keep saying stay, but the words come broken
 God, if you’re listening, don’t let her slip away
 Not tonight, not here, not this way
 Not this way
-Not this way
-|end_edit|`,
+Not this way`,
       },
       {
         title: `Happy When I'm Rich`,
@@ -2592,9 +2590,7 @@ And I repaid you with a distance
 That felt too much like home
 
 Lioness lost…
-Lioness lost…
-
-￼`,
+Lioness lost…`,
       },
       {
         title: `Lioness Lost (Unfinished Tides)`,
