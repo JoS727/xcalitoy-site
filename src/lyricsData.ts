@@ -617,7 +617,53 @@ I love you`,
         title: `Two shirts`,
         slug: `two-shirts`,
         soundcloud: `https://soundcloud.com/calitoy/two-shirts`,
-        lyrics: null,
+        lyrics: `Two shirts
+One pair of shoes
+Passport photo
+Crinkled and used
+Window seat
+Cheek to the glass
+Clouds like crumpled
+Paper maps
+
+All I own in a carry-on heart
+Stickers on the suitcase
+Stories in the scars
+Leaving feels like landing in the dark
+But every road keeps writing who we are
+All I own in a carry-on heart
+
+Coffee cooling
+Gate last call
+Name mispronounced
+Over it all
+Strangers laughing
+In another tongue
+I just hum
+And bite my thumb (mm)
+
+All I own in a carry-on heart
+Stickers on the suitcase
+Stories in the scars
+Leaving feels like landing in the dark
+But every road keeps writing who we are
+All I own in a carry-on heart
+
+Missed trains
+Wrong turns
+Still I keep
+Letting the borders blur
+Same sky
+New stars
+Every night
+Packs me a softer guard
+
+All I own in a carry-on heart
+Stickers on the suitcase
+Stories in the scars
+Leaving feels like landing in the dark
+But every road keeps writing who we are
+All I own in a carry-on heart`,
       },
       {
         title: `Still Here`,
@@ -2596,7 +2642,190 @@ Lioness lost…`,
         title: `Lioness Lost (Unfinished Tides)`,
         slug: `lioness-lost-unfinished-tides`,
         soundcloud: `https://soundcloud.com/calitoy/lioness-lost-unfinished-tides`,
-        lyrics: null,
+        lyrics: `I spent years drifting through cities and coastlines
+Sleeping beneath foreign skies and borrowed names
+A year after homelessness I finally found happiness
+Then chose the wrong road and lost it all again
+
+You are the map I never had
+The fierce quiet in a crowd of rain
+I learned to find happiness for two
+Then I went and broke it for one
+
+Two months
+That’s all we were
+Your boots beside my apartment door
+Your shadow stitched into California light
+Like something I was supposed to survive beside
+
+And somewhere east beyond the black water
+The Strait of Hormuz kept breathing
+Like the world already knew
+You would become a memory before I did
+
+I met you beneath a thin-lit sky
+Where strangers disappear by dawn
+You stood like discipline in human form
+While I was static trying to become a song
+
+You laughed like broken neon buzzing
+Like beauty trying hard not to shake
+And I watched every room turn toward you
+The way coastlines turn toward waves
+
+She buys the drinks
+Pays every tab
+Keeps the fire lit for everybody else
+As if giving pieces of herself away
+Might finally prove she deserved to stay
+
+But somewhere underneath the glow
+Beneath designer smiles and crowded bars
+Was a frightened animal pacing circles
+Inside a kingdom built from scars
+
+She laughs at innocence
+Because she’s sure it can’t exist
+And tears apart the gentlest souls
+She secretly would miss
+
+Lioness
+I hurt your heart
+The world was wide and wild
+And you learned to bare your teeth
+Before you learned to trust a smile
+
+Every wound became a kingdom
+Every scar became a shield
+Now we bleed through all the love
+We never really learned to feel
+
+Every new town writes a promise
+In the sand beside the tide
+But we keep washing out the path
+Back to where we used to hide
+
+Lioness
+Lioness
+I lost the dawn from my hand
+
+She’s a Disney rollercoaster painted gold in neon light
+Built to make the whole world scream and feel alive at night
+But nobody maintained the rails beneath the spinning show
+Now every sharp turn fractures things she’ll never let you know
+
+And I was no safe harbor either
+No calm inside the storm
+I loved like flooding power lines
+Bright for a second, then gone warm
+
+I chased my own shadow through market streets
+Through motel lights and coastal towns
+Learning how to disappear
+Before anyone could pin me down
+
+Travel taught me how to leave too much
+Taught me how to trust too late
+And every road away from you
+Started feeling permanent
+
+Now your suitcase holds my silence
+Like rust gathering on steel
+And every silence after midnight
+Feels more honest than what’s real
+
+Lioness
+You carried fire in your hands
+Buying broken souls a moment
+While you sank into the sand
+
+And I kept moving like a ghost
+Afraid of roots, afraid of rest
+Two collapsing stars pretending
+We could somehow survive ourselves
+
+Every coastline in California
+Feels empty when the sun goes down
+Because I lost my lioness
+Before either of us were found
+
+Lioness
+Lioness
+I hear your silence now
+
+I can still see the frightened child
+Beneath the smoke and noise
+Buried under cynicism
+Tests and anger and decoys
+
+You wanted love without surrender
+Truth without the pain
+But every time the tracks bent hard
+You derailed again
+
+And I sharpened all my edges
+Till I cut what I regret
+Turned tenderness into distance
+Turned fear into neglect
+
+No screaming in the ending
+No cinematic goodbye
+Just disappointment cold as ocean fog
+And your eyes refusing mine
+
+Somewhere now the dark sea carries you
+Past burning water lines
+While I haunt these coastal highways
+Trying to outrun time
+
+But memory moves like tides do
+It returns whether asked or not
+And some people become ghosts
+Long before they’re gone
+
+Lioness lost
+Lioness lost
+You became the map I burned
+
+A home collapsing into static
+A fire I could never hold
+Two souls trying to love each other
+With hands already full of ghosts
+
+Every new dawn breaks unfinished
+Every night still says your name
+And somewhere underneath the wreckage
+I know you loved me just the same
+
+Lioness
+Lioness
+The tide still carries you east
+
+And I remain here on the coastline
+Half alive and half released
+
+You taught me how to anchor
+Even when I’m built to roam
+And I repaid you with a distance
+That felt too much like home
+
+Lioness lost…
+Lioness lost…
+
+Some nights I swear I hear you
+In the shifting of the sea
+A footstep on the hallway
+Or a door half-closed to me
+
+Maybe you are moving forward
+Maybe you are turning back
+Maybe we are both just shadows
+Fading off a railroad track
+
+The shoreline keeps its secrets
+And the water never speaks
+I wait inside the questions
+As the sky above`,
       },
       {
         title: `Locked Out`,
