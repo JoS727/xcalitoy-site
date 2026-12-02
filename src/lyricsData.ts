@@ -3374,7 +3374,49 @@ Maybe we will make each other more`,
         title: `Two Light`,
         slug: `two-light`,
         soundcloud: `https://soundcloud.com/calitoy/two-light`,
-        lyrics: null,
+        lyrics: `You said the night keeps whisperin’, “You don’t belong.”
+But I hear your heartbeat singin’ — it’s still a song.
+The walls don’t mean forever, the pain ain’t carved in stone,
+You’ve built a fire from your ashes, you are not alone.
+
+When the stars fall quiet and the room feels cold,
+Let my voice remind you — there’s a hand to hold.
+
+Hold on, just breathe through the night,
+Even broken hearts still light up the sky.
+Don’t fade, I swear you’ll see —
+You’re stronger than the storm inside your sea.
+Hold on, stay with me.
+
+The mirror lies, but I see truth behind your eyes,
+Every scar’s a story where you refused to die.
+There’s a dawn that’s waitin’ where the shadows can’t remain,
+You are not your sorrow — you are what remains.
+
+And if the weight feels endless, like you can’t go on,
+I’ll hum your song until the hurt is gone.
+
+Hold on, just breathe through the night,
+Even broken hearts still light up the sky.
+Don’t fade, I swear you’ll see —
+You’re stronger than the storm inside your sea.
+Hold on, stay with me.
+
+Every tear’s a prayer the universe keeps,
+Every breath you take rewrites destiny.
+And if you can’t see the light, I’ll be the flame —
+Call my name, call my name.
+
+Hold on, through the ache, through the rain,
+Through the silence, through the pain.
+There’s a world that still needs what you bring —
+Every voice like yours makes angels sing.
+Hold on — stay with me.
+Stay with me.
+
+You’re not alone.
+Not tonight.
+Not ever.`,
       },
     ],
   },
