@@ -20,11 +20,7 @@ const MERCH_URL = 'https://merch.calitoy.com';
 const navLinks = [
   { href: '/', label: 'Music' },
   { href: '/lyrics', label: 'Lyrics' },
-  { href: '/dj', label: 'AI DJ' },
-  { href: '/tarosyn', label: 'Tarosyn' },
-  { href: '/desmu5', label: 'Desmu5' },
   { href: MERCH_URL, label: 'Merch' },
-  { href: '/about', label: 'About' },
   { href: '/epk', label: 'EPK' },
 ];
 
