@@ -35,7 +35,7 @@ body { overflow-x:hidden; }
   align-items:center; justify-content:center; gap:.7rem; text-align:center;
   background:var(--ink2); padding:clamp(1rem,3vw,2rem); min-height:34vh; }
 .pane::before { content:""; position:absolute; inset:0;
-  background:linear-gradient(160deg, rgba(8,9,18,.55), rgba(8,9,18,.86)), var(--bg) center/cover no-repeat;
+  background:linear-gradient(160deg, rgba(8,9,18,.55), rgba(8,9,18,.86)), var(--bg) var(--pos, 50% 18%)/cover no-repeat;
   transition:transform .5s ease, filter .5s ease; z-index:0; }
 .pane::after { content:""; position:absolute; inset:10px; border:1px solid rgba(255,255,255,0);
   border-radius:2px; transition:border-color .3s; pointer-events:none; z-index:3; }
@@ -199,7 +199,7 @@ a.prod-item:hover .pi-name, a.media-item:hover .mi-name { color:var(--gold); }
 
 <main class="window" aria-label="Choose your Calitoy">
   <div data-calitoy-window="inline"></div>
-  <a class="pane t-code" data-enter="code" data-label="CALITOY.ORG" href="https://calitoy.org" style="--bg:url('/assets/id-agency.jpg')">
+  <a class="pane t-code" data-enter="code" data-label="CALITOY.ORG" href="https://calitoy.org" style="--bg:url('/assets/id-agency.jpg');--pos:52% 17%">
     <span class="glyph">01</span>
     <span class="frame" aria-hidden="true"></span>
     <img class="logo" src="/assets/pane-agency.png" alt="Calitoy">
@@ -208,7 +208,7 @@ a.prod-item:hover .pi-name, a.media-item:hover .mi-name { color:var(--gold); }
     <span class="domain">calitoy.org</span>
     <span class="enter">Enter</span>
   </a>
-  <a class="pane t-calligraphy" data-enter="calligraphy" data-label="XCALITOY" href="https://xcalitoy.com" style="--bg:url('/assets/id-songwriter.jpg')">
+  <a class="pane t-calligraphy" data-enter="calligraphy" data-label="XCALITOY" href="https://xcalitoy.com" style="--bg:url('/assets/id-songwriter.jpg');--pos:58% 18%">
     <span class="glyph">02</span>
     <span class="frame" aria-hidden="true"></span>
     <img class="logo" src="/assets/logo-music.png" alt="Calitoy music">
@@ -217,7 +217,7 @@ a.prod-item:hover .pi-name, a.media-item:hover .mi-name { color:var(--gold); }
     <span class="domain">xcalitoy.com</span>
     <span class="enter">Enter</span>
   </a>
-  <a class="pane t-notes" data-enter="notes" data-label="AUTHOR.CALITOY" href="https://author.calitoy.com" style="--bg:url('/assets/id-author.jpg')">
+  <a class="pane t-notes" data-enter="notes" data-label="AUTHOR.CALITOY" href="https://author.calitoy.com" style="--bg:url('/assets/id-author.jpg');--pos:60% 19%">
     <span class="glyph">03</span>
     <span class="frame" aria-hidden="true"></span>
     <div class="textlogo">CALITOY</div>
@@ -226,7 +226,7 @@ a.prod-item:hover .pi-name, a.media-item:hover .mi-name { color:var(--gold); }
     <span class="domain">author.calitoy.com</span>
     <span class="enter">Enter</span>
   </a>
-  <a class="pane t-money" data-enter="money" data-label="JOSEPH CALITOY" href="https://josephcalitoy.com" style="--bg:url('/assets/id-consultant.jpg')">
+  <a class="pane t-money" data-enter="money" data-label="JOSEPH CALITOY" href="https://josephcalitoy.com" style="--bg:url('/assets/id-consultant.jpg');--pos:46% 14%">
     <span class="glyph">04</span>
     <span class="frame" aria-hidden="true"></span>
     <img class="logo" src="/assets/pane-consultant.svg" alt="Joseph Calitoy">
