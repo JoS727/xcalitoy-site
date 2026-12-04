@@ -61,6 +61,9 @@ body { overflow-x:hidden; }
   letter-spacing:.3em; text-shadow:0 0 24px rgba(120,60,255,.45); }
 .textlogo small { display:block; font-size:.5em; letter-spacing:.55em; color:var(--gold-soft); font-weight:400; margin-top:.35em; }
 
+.contact-section { flex:0 0 auto; background:#080914; border-top:1px solid rgba(216,182,106,.25);
+  padding:clamp(1.6rem,4vw,3rem) clamp(.9rem,3vw,2rem); }
+.contact-section .f-contact { margin:0 auto; padding-top:0; border-top:0; }
 .site-footer { flex:0 0 auto; border-top:1px solid rgba(216,182,106,.25); background:#06070f;
   padding:clamp(1.2rem,3vw,2.2rem) clamp(.9rem,3vw,2rem) 1rem; }
 .f-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; max-width:1320px; margin:0 auto; }
@@ -220,6 +223,23 @@ body { overflow-x:hidden; }
 </main>
 
 
+<section class="contact-section" aria-label="Get in touch">
+  <div class="f-contact" id="contact">
+    <div class="f-contact-copy">
+      <h4>Get in touch</h4>
+      <p>One form reaches the whole desk. Tell us which door you belong at and you'll be routed there.</p>
+    </div>
+    <form id="contact-form" class="f-form" novalidate>
+      <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+      <input type="email" name="email" placeholder="Email" autocomplete="email" required>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="Leave this empty">
+      <textarea name="message" rows="3" placeholder="What do you need?" required></textarea>
+      <button type="submit">Send</button>
+      <p class="f-status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="f-grid">
     <div class="f-col">
@@ -259,20 +279,6 @@ body { overflow-x:hidden; }
       <a href="https://tarosyn.com">Tarosyn</a>
       <a href="https://kalistoi.com">Kalistoi — comedy</a>
     </div>
-  </div>
-  <div class="f-contact" id="contact">
-    <div class="f-contact-copy">
-      <h4>Get in touch</h4>
-      <p>One form reaches the whole desk. Tell us which door you belong at and you'll be routed there.</p>
-    </div>
-    <form id="contact-form" class="f-form" novalidate>
-      <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
-      <input type="email" name="email" placeholder="Email" autocomplete="email" required>
-      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="Leave this empty">
-      <textarea name="message" rows="3" placeholder="What do you need?" required></textarea>
-      <button type="submit">Send</button>
-      <p class="f-status" id="form-status" role="status"></p>
-    </form>
   </div>
   <div class="f-bottom">
     <span>&copy; 2026 CALITOY</span>
