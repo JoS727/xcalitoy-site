@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Music — CALITOY</title>
+<meta name="description" content="Voice, beat, tempo, structure — music and songwriting by Joseph C. Calitoy.">
+<meta name="theme-color" content="#080912">
+<link rel="icon" type="image/png" href="/assets/calitoy-graffiti-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --ink: hsl(235, 42%, 5%); --ink2: hsl(235, 34%, 8%);
+  --violet: hsl(264, 100%, 72%); --gold: hsl(41, 65%, 54%);
+  --gold-soft: rgba(216,182,106,.75); --line: rgba(255,255,255,.09);
+  --steel: hsl(222, 45%, 78%);
+  --display: 'Space Grotesk', -apple-system, sans-serif;
+  --body: 'Inter', -apple-system, sans-serif;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body { background:var(--ink); color:#fff; font-family:var(--body); min-height:100vh; display:flex; flex-direction:column; }
+a { color:inherit; text-decoration:none; }
+img { max-width:100%; display:block; }
+
+
+.hero { position:relative; min-height:56vh; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; text-align:center; padding:clamp(2.4rem,7vh,5rem) clamp(1rem,4vw,2rem);
+  gap:1rem; overflow:hidden; }
+.hero::before { content:""; position:absolute; inset:0;
+  background:linear-gradient(175deg, rgba(8,9,18,.62), rgba(8,9,18,.92)), var(--bg) center/cover no-repeat;
+  z-index:0; }
+.hero > * { position:relative; z-index:1; }
+.hero .logo { max-height:clamp(52px,11vh,96px); max-width:min(72vw,420px); width:auto;
+  filter:drop-shadow(0 0 22px rgba(120,60,255,.4)); }
+.hero .script-logo { max-width:min(64vw,340px); }
+.hero h1 { font-family:var(--display); font-size:clamp(1.5rem,4.5vw,2.6rem); letter-spacing:.22em;
+  text-transform:uppercase; font-weight:500; }
+.hero .lede { color:var(--steel); max-width:52ch; font-size:clamp(.85rem,1.8vw,1rem); line-height:1.65; }
+.cta { display:inline-block; margin-top:.6rem; background:transparent; color:var(--gold);
+  border:1px solid var(--gold); padding:.7em 2.4em; font-family:var(--display); letter-spacing:.28em;
+  text-transform:uppercase; font-size:.72rem; border-radius:3px; transition:.25s; }
+.cta:hover { background:rgba(216,182,106,.15); box-shadow:0 0 26px rgba(216,182,106,.25); }
+.body-wrap { max-width:1100px; margin:0 auto; padding:clamp(1.6rem,4vw,3rem) clamp(1rem,4vw,2rem); width:100%; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+.card { background:rgba(255,255,255,.045); border:1px solid var(--line); border-radius:4px;
+  padding:1.2rem 1.3rem; display:flex; flex-direction:column; gap:.5rem; transition:.25s; }
+.card:hover { border-color:rgba(216,182,106,.5); transform:translateY(-3px); }
+.card .k { font-size:.6rem; letter-spacing:.28em; text-transform:uppercase; color:var(--violet); }
+.card h3 { font-family:var(--display); font-size:1.02rem; letter-spacing:.04em; }
+.card p { font-size:.82rem; color:rgba(255,255,255,.66); line-height:1.55; flex:1; }
+.card .go { font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-soft); }
+.pills { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.4rem; }
+.pills a { font-size:.66rem; letter-spacing:.16em; text-transform:uppercase; border:1px solid var(--line);
+  padding:.45em 1em; border-radius:99px; color:rgba(255,255,255,.72); transition:.2s; }
+.pills a:hover { border-color:var(--gold); color:var(--gold); }
+.section-title { font-family:var(--display); font-size:.7rem; letter-spacing:.34em; text-transform:uppercase;
+  color:var(--gold-soft); margin:2.2rem 0 1rem; text-align:center; }
+@media (max-width:430px) { .hero { min-height:44vh; } }
+
+
+.site-footer { flex:0 0 auto; border-top:1px solid rgba(216,182,106,.25); background:#06070f;
+  padding:clamp(1.2rem,3vw,2.2rem) clamp(.9rem,3vw,2rem) 1rem; }
+.f-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; max-width:1320px; margin:0 auto; }
+.f-col h4 { font-family:var(--display); font-size:.68rem; letter-spacing:.3em; text-transform:uppercase;
+  color:var(--gold-soft); margin-bottom:.7rem; padding-bottom:.45rem; border-bottom:1px solid var(--line); }
+.f-col a { display:block; font-size:.8rem; color:rgba(255,255,255,.78); padding:.24em 0; transition:.2s; }
+.f-col a:hover { color:var(--gold); transform:translateX(3px); }
+.f-contact { display:grid; grid-template-columns:1fr 2fr; gap:1.4rem; max-width:1320px; margin:1.6rem auto 0;
+  padding-top:1.3rem; border-top:1px solid var(--line); }
+.f-contact h4 { font-family:var(--display); font-size:.68rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold-soft); }
+.f-contact p { font-size:.8rem; color:rgba(255,255,255,.6); margin-top:.5rem; line-height:1.5; max-width:40ch; }
+.f-form { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; position:relative; }
+.f-form textarea { grid-column:1/-1; }
+.f-form input, .f-form textarea { background:rgba(255,255,255,.05); border:1px solid var(--line);
+  color:#fff; padding:.65em .8em; font-family:var(--body); font-size:.85rem; border-radius:3px; }
+.f-form input:focus, .f-form textarea:focus { outline:none; border-color:rgba(216,182,106,.5); }
+.f-form .hp { position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
+.f-form button { grid-column:1/-1; justify-self:start; background:transparent; color:var(--gold);
+  border:1px solid var(--gold); padding:.55em 2.2em; font-family:var(--display); letter-spacing:.25em;
+  text-transform:uppercase; font-size:.68rem; cursor:pointer; border-radius:3px; transition:.25s; }
+.f-form button:hover { background:rgba(216,182,106,.15); }
+.f-form button:disabled { opacity:.5; cursor:wait; }
+.f-status { grid-column:1/-1; font-size:.75rem; color:var(--violet); min-height:1em; }
+.f-bottom { display:flex; flex-wrap:wrap; gap:1.2rem; justify-content:center; align-items:center;
+  max-width:1320px; margin:1.6rem auto 0; padding-top:1rem; border-top:1px solid var(--line);
+  font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.45); }
+.f-bottom a:hover { color:var(--gold); }
+@media (max-width:760px) { .f-grid { grid-template-columns:1fr 1fr; } .f-contact { grid-template-columns:1fr; } }
+@media (max-width:430px) { .f-grid { grid-template-columns:1fr; } .f-form { grid-template-columns:1fr; } }
+
+/* ===== arrival: you enter from outside the window ===== */
+@keyframes arrive { from { transform:scale(1.05); filter:blur(10px) brightness(.35); opacity:.4; }
+  to { transform:scale(1); filter:blur(0) brightness(1); opacity:1; } }
+body.enter-t-code { animation:arrive-code .8s steps(8,end) both; }
+@keyframes arrive-code { 0%{filter:brightness(0) blur(6px); transform:scale(1.04)}
+  40%{filter:brightness(.4) blur(3px)} 55%{filter:brightness(1.1)} 100%{filter:none; transform:scale(1)} }
+body.enter-t-calligraphy { animation:arrive-ink .85s ease-out both; }
+@keyframes arrive-ink { 0%{opacity:0; transform:scale(1.06) rotate(.6deg); filter:blur(14px)}
+  100%{opacity:1; transform:scale(1) rotate(0); filter:blur(0)} }
+body.enter-t-notes { animation:arrive-page .75s cubic-bezier(.4,.1,.2,1) both; }
+@keyframes arrive-page { 0%{opacity:.2; transform:perspective(900px) rotateX(9deg) scale(1.04)}
+  100%{opacity:1; transform:perspective(900px) rotateX(0) scale(1)} }
+body.enter-t-money { animation:arrive-gold .8s ease-out both; }
+@keyframes arrive-gold { 0%{filter:sepia(.9) brightness(.6); transform:scale(1.05)}
+  45%{filter:sepia(.3) brightness(1.15)} 100%{filter:none; transform:scale(1)} }
+@media (prefers-reduced-motion: reduce) { body[class*="enter-t-"] { animation:none !important; } }
+
+/* persistent themed frame around each section (subtle) */
+body[class*="enter-t-"]::after { content:""; position:fixed; inset:9px; pointer-events:none; z-index:80; }
+body.enter-t-code::after { border:1px dashed rgba(150,120,255,.38); outline:1px solid rgba(150,120,255,.12); outline-offset:4px; }
+body.enter-t-notes::after { border:1px solid rgba(255,255,255,.10); border-top:none;
+  background:repeating-linear-gradient(to bottom, transparent 0 7px, rgba(180,200,255,.07) 7px 8px);
+  background-size:100% 30px; background-repeat:no-repeat; background-position:top; }
+body.enter-t-calligraphy::after { border:2px solid rgba(216,182,106,.4); border-radius:255px 15px 225px 15px/15px 225px 15px 255px; }
+body.enter-t-money::after { border:1px solid rgba(216,182,106,.35); outline:1px solid rgba(216,182,106,.16); outline-offset:3px; }
+</style>
+</head>
+<body class="enter-t-calligraphy">
+<section class="hero" style="--bg:url('/assets/id-songwriter.jpg')">
+  <img class="logo" src="/assets/logo-music.png" alt="Calitoy music">
+  <h1>Music</h1>
+  <p class="lede">Voice, beat, tempo, structure — writing by Joseph C. Hear the songs, wear the merch, ship your own with Stamp.</p>
+  <a class="cta" href="https://xcalitoy.com">Hear the writing</a>
+</section>
+<main class="body-wrap">
+
+<div class="cards">
+  <a class="card" href="https://xcalitoy.com">
+    <span class="k">Songwriter</span><h3>Xcalitoy.com</h3>
+    <p>Voice, beat, tempo, structure — the writing portfolio, straight from the source.</p>
+    <span class="go">Listen →</span>
+  </a>
+  <a class="card" href="/merch/">
+    <span class="k">Wear it</span><h3>Merch store</h3>
+    <p>The official merch store — drops, staples, and the marks from the records.</p>
+    <span class="go">Shop →</span>
+  </a>
+  <a class="card" href="/stamp/">
+    <span class="k">For musicians</span><h3>Calitoy Stamp</h3>
+    <p>A musician's fastest access to an online living — links, releases, and presence in one stamp.</p>
+    <span class="go">Get stamped →</span>
+  </a>
+</div>
+<h4 class="section-title">From the catalog</h4>
+<div class="pills">
+  <a href="https://xcalitoy.com">Love Louder</a>
+  <a href="https://xcalitoy.com">Last Seen</a>
+  <a href="https://xcalitoy.com">Locked Out</a>
+  <a href="/merch/">Merch drops</a>
+  <a href="https://blog.calitoy.com">Release notes</a>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-grid">
+    <div class="f-col">
+      <h4>Agency</h4>
+      <a href="https://calitoy.org">Calitoy.org — brand strategy</a>
+      <a href="https://agency.calitoy.com">Creative Agency</a>
+      <a href="/casting/">Casting — film</a>
+      <a href="/content/">Content</a>
+      <a href="/customs/">Customs</a>
+      <a href="https://calitoymuse.com">Muse — fashion</a>
+      <a href="https://calitoywares.com">Wares — goods</a>
+      <a href="https://brushedpast.com">Brushed Past — art</a>
+      <a href="https://girlnextup.com">Girl Next Up — stories</a>
+      <a href="https://spoofdaily.com">Spoof Daily — news</a>
+      <a href="https://risentoday.com">Risen Today — spirit</a>
+      <a href="https://openedterminal.com">Opened Terminal — tech</a>
+      <a href="https://run2play.app">Run2Play — play</a>
+    </div>
+    <div class="f-col">
+      <h4>Music</h4>
+      <a href="https://xcalitoy.com">Xcalitoy.com — songwriter</a>
+      <a href="/merch/">Merch store</a>
+      <a href="/stamp/">Calitoy Stamp — for musicians</a>
+      <a href="https://blog.calitoy.com">Blog</a>
+    </div>
+    <div class="f-col">
+      <h4>Author</h4>
+      <a href="https://author.calitoy.com">Author.calitoy.com</a>
+      <a href="https://www.amazon.com/dp/B0HQ5KVQDW">727 Things — the book</a>
+      <a href="https://www.amazon.com/s?k=paper+boy+joseph+calitoy">Paper Boy — novels</a>
+    </div>
+    <div class="f-col">
+      <h4>Consultant</h4>
+      <a href="https://josephcalitoy.com">JosephCalitoy.com</a>
+      <a href="https://calendly.com/joseph-xcalitoy/consultation">Book a session — $500</a>
+      <a href="https://calitoycore.com">CalitoyCore</a>
+      <a href="https://tarosyn.com">Tarosyn</a>
+      <a href="https://kalistoi.com">Kalistoi — comedy</a>
+    </div>
+  </div>
+  <div class="f-contact" id="contact">
+    <div class="f-contact-copy">
+      <h4>Get in touch</h4>
+      <p>One form reaches the whole desk. Tell us which door you belong at and you'll be routed there.</p>
+    </div>
+    <form id="contact-form" class="f-form" novalidate>
+      <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+      <input type="email" name="email" placeholder="Email" autocomplete="email" required>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="Leave this empty">
+      <textarea name="message" rows="3" placeholder="What do you need?" required></textarea>
+      <button type="submit">Send</button>
+      <p class="f-status" id="form-status" role="status"></p>
+    </form>
+  </div>
+  <div class="f-bottom">
+    <span>&copy; 2026 CALITOY</span>
+    <a href="/full">Full Hub</a>
+    <a href="https://blog.calitoy.com">Blog</a>
+    <a href="#contact">Contact</a>
+    <a href="mailto:hello@calitoy.com">hello@calitoy.com</a>
+  </div>
+</footer>
+<script>
+document.getElementById('contact-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target, s = document.getElementById('form-status');
+  s.textContent = 'Sending...'; f.querySelector('button').disabled = true;
+  try {
+    const r = await fetch('/api/contact', { method: 'POST', body: new FormData(f) });
+    const j = await r.json();
+    if (j.ok) { s.textContent = "Sent. You'll hear back soon."; f.reset(); }
+    else { s.textContent = j.error || 'Something went wrong.'; }
+  } catch (err) { s.textContent = 'Network error — try again.'; }
+  f.querySelector('button').disabled = false;
+});
+</script>
+
+</body>
+</html>
