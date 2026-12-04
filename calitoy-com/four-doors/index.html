@@ -28,12 +28,6 @@ a { color:inherit; text-decoration:none; }
 img { max-width:100%; display:block; }
 
 body { overflow-x:hidden; }
-.topbar { display:flex; align-items:center; justify-content:space-between;
-  padding:.7rem clamp(.9rem,3vw,1.6rem); border-bottom:1px solid var(--line);
-  background:rgba(8,9,18,.85); backdrop-filter:blur(8px); flex:0 0 auto; }
-.wordmark { font-family:var(--display); font-weight:700; letter-spacing:.42em; font-size:.95rem; }
-.wordmark span { color:var(--violet); }
-.hint { font-size:.62rem; letter-spacing:.28em; text-transform:uppercase; color:var(--gold-soft); }
 .window { flex:1 1 auto; display:grid; position:relative;
   grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr;
   gap:2px; background:rgba(255,255,255,.14); min-height:0; }
@@ -66,11 +60,36 @@ body { overflow-x:hidden; }
 .contact-section .f-contact { margin:0 auto; padding-top:0; border-top:0; }
 .site-footer { flex:0 0 auto; border-top:1px solid rgba(216,182,106,.25); background:#06070f;
   padding:clamp(1.2rem,3vw,2.2rem) clamp(.9rem,3vw,2rem) 1rem; }
-.f-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; max-width:1320px; margin:0 auto; }
-.f-col h4 { font-family:var(--display); font-size:.68rem; letter-spacing:.3em; text-transform:uppercase;
-  color:var(--gold-soft); margin-bottom:.7rem; padding-bottom:.45rem; border-bottom:1px solid var(--line); }
-.f-col a { display:block; font-size:.8rem; color:rgba(255,255,255,.78); padding:.24em 0; transition:.2s; }
-.f-col a:hover { color:var(--gold); transform:translateX(3px); }
+[data-calitoy-window] { position:absolute; }
+.window .pane:first-of-type .glyph { left:auto; right:14px; }
+.ft-row { display:grid; grid-template-columns:1.4fr 1fr; gap:1.4rem; max-width:1320px; margin:0 auto; }
+.ft-block h4 { font-family:var(--display); font-size:.68rem; letter-spacing:.3em; text-transform:uppercase;
+  color:var(--gold-soft); margin-bottom:.8rem; padding-bottom:.45rem; border-bottom:1px solid var(--line); }
+.rot { position:relative; min-height:170px; }
+.rot-item { position:absolute; inset:0 0 auto 0; opacity:0; visibility:hidden; transform:translateX(14px); transition:opacity .5s, transform .5s, visibility .5s; }
+.rot-item.on { position:relative; opacity:1; visibility:visible; transform:none; }
+.media-item { display:flex; gap:1rem; align-items:center; }
+.media-item img { width:120px; height:120px; object-fit:cover; border:1px solid var(--line); flex:0 0 auto; box-shadow:0 8px 24px rgba(0,0,0,.5); }
+.mi-copy, .prod-item { display:flex; flex-direction:column; gap:.3rem; }
+.mi-kind { font-size:.6rem; letter-spacing:.28em; text-transform:uppercase; color:var(--violet); }
+.mi-name, .pi-name { font-family:var(--display); font-size:1.05rem; letter-spacing:.06em; }
+.mi-sub, .pi-sub { font-size:.8rem; color:rgba(255,255,255,.62); line-height:1.45; }
+.mi-buy, .pi-go { font-size:.66rem; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); margin-top:.2rem; }
+.prod-item { border:1px solid rgba(216,182,106,.3); padding:1.1rem 1.2rem; background:linear-gradient(140deg, rgba(169,112,255,.08), rgba(216,182,106,.05)); min-height:120px; }
+a.prod-item:hover .pi-name, a.media-item:hover .mi-name { color:var(--gold); }
+.rot-dots { display:flex; gap:6px; margin-top:.8rem; }
+.rot-dots i { width:18px; height:3px; background:rgba(255,255,255,.2); cursor:pointer; }
+.rot-dots i.on { background:var(--gold); }
+.rot-ctrl { display:flex; align-items:center; gap:.6rem; margin-top:.8rem; }
+.rot-ctrl .rot-dots { margin-top:0; }
+.rot-ctrl button { background:transparent; border:1px solid var(--line); color:#fff; width:28px; height:28px; cursor:pointer; font-size:1rem; line-height:1; }
+.rot-ctrl button:hover { border-color:var(--gold); color:var(--gold); }
+.ft-about { max-width:1320px; margin:1.6rem auto 0; padding-top:1.3rem; border-top:1px solid var(--line); }
+.ft-about h4 { font-family:var(--display); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:#fff; margin-bottom:.5rem; }
+.ft-about p { font-size:.82rem; line-height:1.85; color:rgba(255,255,255,.6); }
+.ft-about a { color:rgba(255,255,255,.88); border-bottom:1px solid rgba(216,182,106,.3); }
+.ft-about a:hover { color:var(--gold); border-color:var(--gold); }
+@media (max-width:760px) { .ft-row { grid-template-columns:1fr; } .media-item img { width:96px; height:96px; } }
 .f-contact { display:grid; grid-template-columns:1fr 2fr; gap:1.4rem; max-width:1320px; margin:1.6rem auto 0;
   padding-top:1.3rem; border-top:1px solid var(--line); }
 .f-contact h4 { font-family:var(--display); font-size:.68rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold-soft); }
@@ -91,12 +110,11 @@ body { overflow-x:hidden; }
   max-width:1320px; margin:1.6rem auto 0; padding-top:1rem; border-top:1px solid var(--line);
   font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.45); }
 .f-bottom a:hover { color:var(--gold); }
-@media (max-width:760px) { .f-grid { grid-template-columns:1fr 1fr; } .f-contact { grid-template-columns:1fr; } }
-@media (max-width:430px) { .f-grid { grid-template-columns:1fr; } .f-form { grid-template-columns:1fr; } }
+@media (max-width:760px) { .f-contact { grid-template-columns:1fr; } }
+@media (max-width:430px) { .f-form { grid-template-columns:1fr; } }
 
 @media (max-width:760px) {
   .window { grid-template-columns:1fr; grid-template-rows:repeat(4,minmax(38vh,auto)); }
-  .hint { display:none; }
 }
 /* ===== window themes: code / notes / calligraphy / money ===== */
 .frame { position:absolute; inset:10px; z-index:3; pointer-events:none; transition:border-color .3s, box-shadow .3s; }
@@ -178,12 +196,9 @@ body { overflow-x:hidden; }
 </style>
 </head>
 <body>
-<header class="topbar">
-  <a class="wordmark" href="/"><span>C</span>ALITOY</a>
-  <span class="hint">Four doors — pick one</span>
-</header>
 
 <main class="window" aria-label="Choose your Calitoy">
+  <div data-calitoy-window="inline"></div>
   <a class="pane t-code" data-enter="code" data-label="CALITOY.ORG" href="https://calitoy.org" style="--bg:url('/assets/id-agency.jpg')">
     <span class="glyph">01</span>
     <span class="frame" aria-hidden="true"></span>
@@ -241,53 +256,101 @@ body { overflow-x:hidden; }
 </section>
 
 <footer class="site-footer">
-  <div class="f-grid">
-    <div class="f-col">
-      <h4>Agency</h4>
-      <a href="https://calitoy.org">Calitoy.org — brand strategy</a>
-      <a href="https://agency.calitoy.com">Creative Agency</a>
-      <a href="/casting/">Casting — film</a>
-      <a href="/content/">Content</a>
-      <a href="/customs/">Customs</a>
-      <a href="https://calitoymuse.com">Muse — fashion</a>
-      <a href="https://calitoywares.com">Wares — goods</a>
-      <a href="https://brushedpast.com">Brushed Past — art</a>
-      <a href="https://girlnextup.com">Girl Next Up — stories</a>
-      <a href="https://spoofdaily.com">Spoof Daily — news</a>
-      <a href="https://risentoday.com">Risen Today — spirit</a>
-      <a href="https://openedterminal.com">Opened Terminal — tech</a>
-      <a href="https://run2play.app">Run2Play — play</a>
-    </div>
-    <div class="f-col">
-      <h4>Music</h4>
-      <a href="https://xcalitoy.com">Xcalitoy.com — songwriter</a>
-      <a href="/merch/">Merch store</a>
-      <a href="/stamp/">Calitoy Stamp — for musicians</a>
-      <a href="https://blog.calitoy.com">Blog</a>
-    </div>
-    <div class="f-col">
-      <h4>Author</h4>
-      <a href="https://author.calitoy.com">Author.calitoy.com</a>
-      <a href="https://www.amazon.com/dp/B0HQ5KVQDW">727 Things — the book</a>
-      <a href="https://www.amazon.com/s?k=paper+boy+joseph+calitoy">Paper Boy — novels</a>
-    </div>
-    <div class="f-col">
-      <h4>Consultant</h4>
-      <a href="https://josephcalitoy.com">JosephCalitoy.com</a>
-      <a href="https://calendly.com/joseph-xcalitoy/consultation">Book a session — $500</a>
-      <a href="https://calitoycore.com">CalitoyCore</a>
-      <a href="https://tarosyn.com">Tarosyn</a>
-      <a href="https://kalistoi.com">Kalistoi — comedy</a>
-    </div>
+  <div class="ft-row">
+    <section class="ft-block" aria-label="Featured media">
+      <h4>Featured Media</h4>
+      <div class="rot" id="mediaRot" data-interval="5000">
+        <a class="rot-item media-item" href="https://www.amazon.com/dp/B0HQ5KVQDW" target="_blank" rel="noopener">
+          <img src="/assets/media-pause-book.jpg" alt="PAUSE. Don't Kill Yourself — book cover" loading="lazy">
+          <span class="mi-copy"><span class="mi-kind">Book</span><span class="mi-name">PAUSE. Don't Kill Yourself</span><span class="mi-sub">727 Things You HAVE to Do First</span><span class="mi-buy">Buy on Amazon ›</span></span>
+        </a>
+        <a class="rot-item media-item" href="https://elasticstage.com/soundcloud/releases/calitoy-lioness-album" target="_blank" rel="noopener">
+          <img src="/assets/media-lioness.png" alt="Lioness — vinyl single cover" loading="lazy">
+          <span class="mi-copy"><span class="mi-kind">Record · Vinyl Single</span><span class="mi-name">Lioness</span><span class="mi-sub">Pressed on heavyweight vinyl.</span><span class="mi-buy">Buy the vinyl ›</span></span>
+        </a>
+        <a class="rot-item media-item" href="https://elasticstage.com/soundcloud/releases/calitoy-xcalitoy-album" target="_blank" rel="noopener">
+          <img src="/assets/media-xcalitoy-lp.jpg" alt="XCalitoy — vinyl LP cover" loading="lazy">
+          <span class="mi-copy"><span class="mi-kind">Record · Vinyl LP</span><span class="mi-name">XCalitoy</span><span class="mi-sub">The debut album, pressed on heavyweight vinyl.</span><span class="mi-buy">Buy the vinyl ›</span></span>
+        </a>
+        <div class="rot-dots" aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="ft-block" aria-label="Spotlight products">
+      <h4>Spotlight Products</h4>
+      <div class="rot" id="prodRot" data-interval="4000">
+        <a class="rot-item prod-item" href="https://stamp.calitoy.com" target="_blank" rel="noopener">
+          <span class="pi-name">Stamp</span><span class="pi-sub">Free websites for musicians and artists.</span><span class="pi-go">Open Stamp ›</span>
+        </a>
+        <a class="rot-item prod-item" href="https://calitoycore.com" target="_blank" rel="noopener">
+          <span class="pi-name">Core</span><span class="pi-sub">Executive operating system.</span><span class="pi-go">Open Core ›</span>
+        </a>
+        <a class="rot-item prod-item" href="https://tarosyn.com" target="_blank" rel="noopener">
+          <span class="pi-name">Tarosyn</span><span class="pi-sub">Personalized tarot that remembers you.</span><span class="pi-go">Open Tarosyn ›</span>
+        </a>
+        <div class="rot-item prod-item">
+          <span class="pi-name">DeliverId</span><span class="pi-sub">A Calitoy product.</span>
+        </div>
+        <div class="rot-ctrl"><button type="button" class="rot-prev" aria-label="Previous product">‹</button><div class="rot-dots" aria-hidden="true"></div><button type="button" class="rot-next" aria-label="Next product">›</button></div>
+      </div>
+    </section>
+  </div>
+  <div class="ft-about">
+    <h4>Calitoy - Creative Technology - Powered by Man &amp; Machine.</h4>
+    <p>One studio, many working rooms:
+      <a href="https://calitoy.org">Agency</a>,
+      <a href="https://author.calitoy.com">Author</a>,
+      <a href="https://blog.calitoy.com">Blog</a>,
+      <a href="https://brushedpast.com">Brushed Past</a>,
+      <a href="https://calitooler.com">Calitooler</a>,
+      <a href="https://casting.calitoy.com">Casting</a>,
+      <a href="https://clone.calitoy.com">Clone</a>,
+      <a href="https://comsext.calitoy.com">COMSEXT</a>,
+      <a href="https://content.calitoy.com">Content</a>,
+      <a href="https://copy.calitoy.com">Copy</a>,
+      <a href="https://calitoycore.com">Core</a>,
+      <a href="https://calitoy.co">Corp</a>,
+      <a href="https://creative.calitoy.com">Creative</a>,
+      <a href="https://ctmn.calitoy.com">CTMN</a>,
+      <a href="https://custom.calitoy.com">Custom</a>,
+      <a href="https://endof8.com">Endof8</a>,
+      <a href="https://girlnextup.com">Girl Next Up</a>,
+      <a href="https://josephcalitoy.com">Joseph Calitoy</a>,
+      <a href="https://kalistoi.com">Kalistoi</a>,
+      <a href="https://media.calitoy.com">Media</a>,
+      <a href="https://calitoymuse.com">Muse</a>,
+      <a href="https://openedterminal.com">Opened Terminal</a>,
+      <a href="https://risentoday.com">Risen Today</a>,
+      <a href="https://run2play.app">Run2Play</a>,
+      <a href="https://spoofdaily.com">Spoof Daily</a>,
+      <a href="https://stamp.calitoy.com">Stamp</a>,
+      <a href="https://subplantit.com">Subplantit</a>,
+      <a href="https://tarosyn.com">Tarosyn</a> and
+      <a href="https://tres.fyi">Tres</a>.
+    </p>
   </div>
   <div class="f-bottom">
     <span>&copy; 2026 CALITOY</span>
-    <a href="/full">Full Hub</a>
-    <a href="https://blog.calitoy.com">Blog</a>
-    <a href="#contact">Contact</a>
-    <a href="mailto:hello@calitoy.com">hello@calitoy.com</a>
+    <a href="mailto:Info@Calitoy.Org">Info@Calitoy.Org</a>
   </div>
 </footer>
+<script>
+(function () {
+  document.querySelectorAll('.rot').forEach(function (rot) {
+    var items = [].slice.call(rot.querySelectorAll('.rot-item')), i = 0, t, dots = rot.querySelector('.rot-dots');
+    if (!items.length) return;
+    items.forEach(function (_, k) { var d = document.createElement('i'); dots.appendChild(d); d.addEventListener('click', function () { go(k); start(); }); });
+    function go(k) { i = (k + items.length) % items.length; items.forEach(function (el, n) { el.classList.toggle('on', n === i); }); [].forEach.call(dots.children, function (d, n) { d.classList.toggle('on', n === i); }); }
+    function stop() { clearInterval(t); }
+    function start() { stop(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(function () { go(i + 1); }, +rot.dataset.interval || 5000); }
+    var p = rot.querySelector('.rot-prev'), n = rot.querySelector('.rot-next');
+    if (p) p.addEventListener('click', function () { go(i - 1); start(); });
+    if (n) n.addEventListener('click', function () { go(i + 1); start(); });
+    rot.addEventListener('mouseenter', stop); rot.addEventListener('mouseleave', start);
+    go(0); start();
+  });
+})();
+</script>
+<script src="/assets/calitoy-window.js" defer></script>
 <script>
 document.getElementById('contact-form').addEventListener('submit', async (e) => {
   e.preventDefault();
