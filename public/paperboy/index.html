@@ -1,20 +1,75 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Xcalitoy.com</title>
-    <meta name="description" content="Voice, Beat, Tempo, Structure, and Writing by Joseph Calitoy. Musically enhanced with AI. Official music, lyrics, visuals, and booking." />
-    <meta property="og:title" content="Xcalitoy.com" />
-    <meta property="og:description" content="Voice, Beat, Tempo, Structure, and Writing by Joseph Calitoy. Musically enhanced with AI. Official music, lyrics, visuals, and booking." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Xcalitoy.com" />
-    <meta name="twitter:description" content="Voice, Beat, Tempo, Structure, and Writing by Joseph Calitoy. Musically enhanced with AI. Official music, lyrics, visuals, and booking." />
-    <link rel="icon" type="image/png" href="/calitoy-favicon.png" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper Boy — The Musical Adaptation | XCalitoy</title>
+  <meta name="description" content="Listen to Paper Boy by Calitoy and discover the book That Newsie Kid by Joseph M. Calitoy." />
+  <link rel="canonical" href="https://xcalitoy.com/paperboy/" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xcalitoy.com/paperboy/">
+  <meta property="og:title" content="Paper Boy — The Musical Adaptation">
+  <meta property="og:description" content="Listen to Paper Boy by Calitoy and discover the book That Newsie Kid by Joseph M. Calitoy.">
+  <meta property="og:image" content="https://xcalitoy.com/paperboy/paper-boy-cover.webp">
+  <meta name="theme-color" content="#090b13">
+  <style>
+    :root{color-scheme:dark;--ink:#090b13;--panel:#111522;--cream:#f7e8c9;--muted:#b9b1a3;--orange:#f36b2d;--pink:#ed278b;--blue:#078eae;--gold:#e7b94f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 78% 20%,#122c45 0,transparent 34rem),linear-gradient(145deg,#090b13,#10121d 65%,#090b13);color:var(--cream);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+    a{color:inherit}.shell{width:min(1120px,calc(100% - 40px));margin:auto}.top{padding:26px 0;border-bottom:1px solid #ffffff20}.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--muted)}.brand strong{color:var(--cream);font-size:.9rem;letter-spacing:.16em}.brand a{text-decoration:none}
+    .hero{display:grid;grid-template-columns:minmax(280px,440px) minmax(0,1fr);gap:clamp(34px,7vw,90px);align-items:center;padding:clamp(52px,9vw,112px) 0 78px}.cover-wrap{position:relative;max-width:440px;margin:auto}.cover-wrap:before{content:"";position:absolute;inset:12% -8% -5%;background:var(--blue);filter:blur(70px);opacity:.22;z-index:0}.cover{position:relative;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #ffffff35;box-shadow:0 32px 80px #000a;z-index:1}
+    .eyebrow{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--orange);font-weight:800}.title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.2rem,8vw,6.5rem);line-height:.9;letter-spacing:-.055em;margin:18px 0 12px;color:var(--cream)}.subtitle{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.35rem,3vw,2rem);color:var(--gold);margin:0 0 28px}.intro{font-size:1.08rem;color:#e2d7c5;max-width:590px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:800;border:1px solid var(--orange);background:var(--orange);color:#171018;transition:.2s}.button:hover{transform:translateY(-2px);box-shadow:0 12px 30px #f36b2d33}.button.secondary{background:transparent;color:var(--cream);border-color:#ffffff55}
+    .story{border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20;padding:54px 0 62px;display:grid;grid-template-columns:1fr 1fr;gap:48px}.story h2,.credit h2{font:700 clamp(1.7rem,3vw,2.5rem)/1.1 Georgia,serif;margin:0 0 16px}.story p{margin:0;color:var(--muted);max-width:580px}.story blockquote{margin:0;padding:20px 0 20px 24px;border-left:3px solid var(--pink);font:italic 1.2rem/1.6 Georgia,serif;color:var(--cream)}
+    .release-links{padding:54px 0 62px;border-bottom:1px solid #ffffff20}.release-links h2{font:700 clamp(1.7rem,3vw,2.5rem)/1.1 Georgia,serif;margin:0 0 16px}.release-links h3{margin:24px 0 12px;font-size:1rem}.release-links p{margin:0 0 20px;color:var(--muted)}.platforms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:12px}.platforms .button{min-height:48px;text-align:center}.button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .credit{padding:60px 0 74px;text-align:center}.credit p{color:var(--muted);margin:12px auto 0;max-width:680px}.credit a{color:var(--gold);text-decoration:none}.credit a:hover{text-decoration:underline}.footer{padding:24px 0 34px;border-top:1px solid #ffffff20;color:#8f8b88;font-size:.76rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer a{text-decoration:none;color:var(--cream)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.cover-wrap{width:min(78vw,390px);grid-row:1}.hero-copy{text-align:center}.intro{margin:auto}.actions{justify-content:center}.story{grid-template-columns:1fr;gap:30px}.brand{letter-spacing:.12em}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="shell brand"><a href="https://xcalitoy.com/"><strong>XCALITOY</strong></a><span>Joseph M. Calitoy · Music &amp; Stories</span></div></header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="cover-wrap"><img class="cover" src="/paperboy/paper-boy-cover.webp" alt="Paper Boy album cover by Calitoy, showing a boy peeking over his newspaper" width="1000" height="1000"></div>
+      <div class="hero-copy">
+        <div class="eyebrow">The musical adaptation</div>
+        <h1 class="title" id="page-title">PAPER<br>BOY</h1>
+        <p class="subtitle">The story behind <em>That Newsie Kid</em></p>
+        <p class="intro"><em>Paper Boy</em> is Calitoy’s musical adaptation of <em>That Newsie Kid</em>, a story about a boy, a morning paper route, a town full of memories, and the quiet power of showing up when it matters.</p>
+        <div class="actions"><a class="button" href="#album">Listen to the album</a><a class="button secondary" href="#book">Find the book</a></div>
+      </div>
+    </section>
+    <section class="story" aria-label="About the story">
+      <div><h2>One story. Two ways to hear it.</h2><p>The book now carries the title <em>That Newsie Kid</em>, with the subtitle <em>Paper Past Forward</em>. <em>Paper Boy</em> remains the name of the musical adaptation and the original title that started this journey.</p></div>
+      <blockquote>“A story about grief, courage, and the quiet power of simply showing up — one morning paper at a time.”</blockquote>
+    </section>
+    <section class="release-links" id="album" aria-labelledby="album-title">
+      <h2 id="album-title">Listen to <em>Paper Boy</em></h2>
+      <h3>Streaming</h3>
+      <div class="platforms">
+          <a class="button secondary" href="https://open.spotify.com/album/1PAscROHZsmyoFHjWckBjy">Spotify</a>
+          <a class="button secondary" href="https://music.apple.com/us/album/paper-boy/1782774803">Apple Music</a>
+          <a class="button secondary" href="https://music.amazon.com/albums/B0DPDSHBDJ">Amazon Music</a>
+          <a class="button secondary" href="https://music.youtube.com/playlist?list=OLAK5uy_neecbEX4BJfjFn802PVloxUEfvQ3kG00Q">YouTube Music</a>
+          <a class="button secondary" href="https://www.pandora.com/AL:42432219">Pandora</a>
+          <a class="button secondary" href="https://listen.tidal.com/album/403034269">TIDAL</a>
+          <a class="button secondary" href="https://www.deezer.com/album/678026061">Deezer</a>
+          <a class="button secondary" href="https://www.youtube.com/playlist?list=OLAK5uy_neecbEX4BJfjFn802PVloxUEfvQ3kG00Q">YouTube</a>
+          <a class="button secondary" href="https://www.boomplay.com/albums/102786827">Boomplay</a>
+          <a class="button secondary" href="https://play.anghami.com/album/1061400681">Anghami</a>
+          <a class="button secondary" href="https://soundcloud.com/search?q=Calitoy%20Paper%20Boy">Search SoundCloud</a>
+      </div>
+      <h3>Digital stores</h3>
+      <div class="platforms">
+          <a class="button secondary" href="https://geo.music.apple.com/us/album/_/1782774803?mt=1&amp;app=itunes&amp;ls=1">iTunes Store</a>
+          <a class="button secondary" href="https://www.amazon.com/dp/B0DPDSHBDJ">Amazon Digital Music</a>
+      </div>
+    </section>
+    <section class="release-links" id="book" aria-labelledby="book-title">
+      <h2 id="book-title"><em>That Newsie Kid</em></h2>
+      <p><em>Paper Past Forward</em> by Joseph M. Calitoy</p>
+      <a class="button" href="https://www.amazon.com/s?k=That+Newsie+Kid+Joseph+M+Calitoy&amp;i=stripbooks">Search Amazon Books</a>
+    </section>
+    <section class="credit"><div class="eyebrow">Written by</div><h2>Joseph M. Calitoy</h2><p>Explore the music and creative work at <a href="https://xcalitoy.com/">XCalitoy.com</a>.</p></section>
+  </main>
+  <footer class="shell footer"><span>© <span id="year">2026</span> Joseph M. Calitoy</span><a href="https://xcalitoy.com/">Back to XCalitoy</a></footer>
+</body>
 </html>
