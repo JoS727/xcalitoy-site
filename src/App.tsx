@@ -1,5 +1,5 @@
+import { useEffect, useState } from 'react';
 import { Router, Route, Switch, useLocation } from 'wouter';
-import { IdentityBar } from './components/IdentityBar';
 import { useHashLocation } from 'wouter/use-hash-location';
 import Home from './pages/Home';
 import SongPage from './pages/SongPage';
@@ -13,8 +13,6 @@ import Desmu5 from './pages/Desmu5';
 import Lyrics from './pages/Lyrics';
 import Tarosyn from './pages/Tarosyn';
 
-import { artistProfile } from './data';
-
 const MERCH_URL = 'https://merch.calitoy.com';
 
 const navLinks = [
@@ -24,14 +22,27 @@ const navLinks = [
   { href: '/epk', label: 'EPK' },
 ];
 
-function NavLink({ href, label, className = 'site-nav__link' }: { href: string; label: string; className?: string }) {
+const CALITOY_WINDOW_SRC = 'https://calitoy.com/assets/calitoy-window.js';
+
+/** Load the shared Calitoy window script once React has rendered its slot in the header. */
+function useCalitoyWindow() {
+  useEffect(() => {
+    if (document.querySelector(`script[src="${CALITOY_WINDOW_SRC}"]`)) return;
+    const script = document.createElement('script');
+    script.src = CALITOY_WINDOW_SRC;
+    script.defer = true;
+    document.body.appendChild(script);
+  }, []);
+}
+
+function NavLink({ href, label, className = 'site-nav__link', onNavigate }: { href: string; label: string; className?: string; onNavigate?: () => void }) {
   const [, navigate] = useLocation();
 
   const isExternal = /^https?:\/\//.test(href);
 
   if (isExternal) {
     return (
-      <a href={href} className={className} target="_blank" rel="noreferrer">
+      <a href={href} className={className} target="_blank" rel="noreferrer" onClick={onNavigate}>
         {label}
       </a>
     );
@@ -44,6 +55,7 @@ function NavLink({ href, label, className = 'site-nav__link' }: { href: string; 
       onClick={(event) => {
         event.preventDefault();
         navigate(href);
+        onNavigate?.();
       }}
     >
       {label}
@@ -52,18 +64,31 @@ function NavLink({ href, label, className = 'site-nav__link' }: { href: string; 
 }
 
 function Navigation() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  useCalitoyWindow();
+
   return (
-    <header className="site-nav-wrap">
+    <header className={`site-nav-wrap${menuOpen ? ' is-open' : ''}`}>
+      <div data-calitoy-window></div>
       <div className="container site-nav">
         <div className="site-nav__brand" style={{ flexDirection: 'row', alignItems: 'center', gap: '.55rem' }}>
           <img src="/love-louder-crest.png" alt="" style={{ width: 30, transform: 'rotate(4deg)' }} data-testid="img-nav-crest" />
           <NavLink href="/" label="Calitoy" className="site-nav__brand-mark" />
           <span className="site-nav__brand-sub" style={{ marginLeft: '.35rem' }}>XCalitoy</span>
         </div>
-        <IdentityBar active="SONGWRITER" />
-        <nav className="site-nav__links" aria-label="Primary">
+        <button
+          type="button"
+          className="site-nav__toggle"
+          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={menuOpen}
+          aria-controls="site-nav-links"
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          {menuOpen ? '✕' : '☰'}
+        </button>
+        <nav id="site-nav-links" className="site-nav__links" aria-label="Primary">
           {navLinks.map((link) => (
-            <NavLink key={link.href} href={link.href} label={link.label} />
+            <NavLink key={link.href} href={link.href} label={link.label} onNavigate={() => setMenuOpen(false)} />
           ))}
         </nav>
       </div>
@@ -96,20 +121,6 @@ export default function App() {
           </div>
         </Route>
       </Switch>
-      <footer>
-        <div className="container">
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: '.5rem' }}>
-            <img src="/calitoy-graffiti-mark.png" alt="" style={{ height: 22 }} />© {new Date().getFullYear()} Calitoy
-          </span>
-          <p>{artistProfile.creativeCredit}</p>
-          <span style={{ display: 'flex', gap: '.9rem', flexWrap: 'wrap' }}>
-            <NavLink href="/about" label="About" className="footer-link" />
-            <NavLink href="/epk" label="EPK" className="footer-link" />
-            <NavLink href="/boards" label="Boards" className="footer-link" />
-            <NavLink href={MERCH_URL} label="Merch" className="footer-link" />
-          </span>
-        </div>
-      </footer>
     </Router>
   );
 }
