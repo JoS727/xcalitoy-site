@@ -1,254 +1,242 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calitoy Creative Agency</title>
-<link rel="icon" type="image/png" href="assets/calitoy-creative-logo.png">
-<meta name="description" content="Calitoy Creative Agency — brand strategy, content, copy, casting, media, and web. The full creative stack under one roof.">
+<title>Calitoy Creative Agency — CORE, CLONE &amp; STAMP</title>
+<meta name="description" content="Ideas deserve an engine. Meet the three platforms in the Calitoy ecosystem: CORE, CLONE, and STAMP.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0d1c'/><rect x='5' y='5' width='9' height='9' fill='none' stroke='%23c9b8ff' stroke-width='2'/><rect x='18' y='5' width='9' height='9' fill='none' stroke='%23c9b8ff' stroke-width='2'/><rect x='5' y='18' width='9' height='9' fill='none' stroke='%23c9b8ff' stroke-width='2'/><rect x='18' y='18' width='9' height='9' fill='none' stroke='%23d8b66a' stroke-width='2'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-  :root { --accent:#8B5CF6; --gold:#F59E0B; --bg:#0A0A0A; }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html,body{background:var(--bg);color:#fff;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  :root { --ink:#0b0d1c; --panel:#12142c; --line:rgba(255,255,255,.09);
+    --text:#e9e9f5; --muted:#9a9ab8; --violet:#c9b8ff; --gold:#d8b66a;
+    --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+  body { background:var(--ink); color:var(--text); font-family:var(--body); line-height:1.55;
+    min-height:100vh; display:flex; flex-direction:column; }
+  a { color:inherit; }
 
-  /* NAV */
-  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(10,10,10,.75);border-bottom:1px solid rgba(255,255,255,.06)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:10px}
-  .brand img{height:34px;width:auto}
-  .brand span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:var(--accent);letter-spacing:-.02em}
-  .nav-link{font-size:14px;color:rgba(255,255,255,.55);transition:.2s}
-  .nav-link:hover{color:#fff}
+  /* compact sticky header: logo + nav in one row */
+  header { position:sticky; top:0; z-index:50; background:rgba(11,13,28,.88); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line); }
+  .bar { width:min(1100px, 94vw); margin:0 auto; display:flex; align-items:center; justify-content:space-between;
+    gap:1rem; height:3.5rem; }
+  .win-btn { display:inline-flex; align-items:center; gap:.5rem; padding:.35rem .65rem .35rem .45rem;
+    border:1px solid var(--line); border-radius:10px; text-decoration:none; transition:border-color .2s; }
+  .win-btn:hover { border-color:rgba(201,184,255,.5); }
+  .win-panes { display:grid; grid-template-columns:6px 6px; grid-template-rows:6px 6px; gap:2px; }
+  .win-panes i { display:block; width:6px; height:6px; border:1.5px solid var(--violet); }
+  .win-panes i:nth-child(4) { border-color:var(--gold); }
+  .win-word { font-family:var(--display); font-weight:700; font-size:.72rem; letter-spacing:.3em; color:var(--text); }
+  nav.top { display:flex; gap:1.5rem; font-size:.82rem; letter-spacing:.1em; text-transform:uppercase; }
+  nav.top a { text-decoration:none; color:var(--muted); transition:color .2s; }
+  nav.top a:hover { color:var(--violet); }
+  .menu-btn { display:none; background:none; border:1px solid var(--line); border-radius:9px; color:var(--text);
+    width:2.3rem; height:2.1rem; cursor:pointer; align-items:center; justify-content:center; }
+  .menu-btn span, .menu-btn span::before, .menu-btn span::after { display:block; width:16px; height:1.5px;
+    background:currentColor; position:relative; transition:transform .2s, background .2s; }
+  .menu-btn span::before, .menu-btn span::after { content:""; position:absolute; left:0; }
+  .menu-btn span::before { top:-5px; } .menu-btn span::after { top:5px; }
+  header.open .menu-btn span { background:transparent; }
+  header.open .menu-btn span::before { transform:translateY(5px) rotate(45deg); }
+  header.open .menu-btn span::after { transform:translateY(-5px) rotate(-45deg); }
 
-  /* HERO */
-  .hero{position:relative;padding:110px 0 80px;text-align:center;overflow:hidden}
-  .glow{position:absolute;inset:0;background:radial-gradient(700px circle at 50% 0%,#8B5CF61a,transparent 70%);pointer-events:none}
-  .pill{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid #8B5CF644;border-radius:999px;padding:7px 16px;margin-bottom:28px}
-  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(38px,7vw,78px);line-height:1.01;letter-spacing:-.03em}
-  h1 .g{background:linear-gradient(120deg,var(--accent),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .sub{max-width:640px;margin:26px auto 0;font-size:18px;line-height:1.65;color:rgba(255,255,255,.58)}
-  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px}
-  .btn{font-weight:600;font-size:15px;border-radius:12px;padding:14px 28px;transition:.2s;cursor:pointer}
-  .btn.primary{background:var(--accent);color:#0A0A0A}
-  .btn.primary:hover{filter:brightness(1.1);transform:translateY(-1px)}
-  .btn.ghost{border:1px solid rgba(255,255,255,.15);color:#fff}
-  .btn.ghost:hover{border-color:rgba(255,255,255,.4)}
+  main { flex:1 0 auto; }
+  .wrap { width:min(1100px, 92vw); margin:0 auto; }
 
-  /* DIVISIONS */
-  .divisions{padding:20px 0 100px}
-  .section-label{font-family:'Space Grotesk',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.06)}
-  .div-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-  .div-card{background:#111113;border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:28px 30px 30px;display:flex;flex-direction:column;gap:14px;transition:.25s;position:relative;overflow:hidden}
-  .div-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,#8B5CF60a,transparent 60%);opacity:0;transition:.3s}
-  .div-card:hover{border-color:#8B5CF555;transform:translateY(-3px)}
-  .div-card:hover::before{opacity:1}
-  .div-code{font-family:'Space Grotesk',sans-serif;font-size:11px;letter-spacing:.15em;color:var(--accent);text-transform:uppercase}
-  .div-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em}
-  .div-desc{font-size:14px;line-height:1.6;color:rgba(255,255,255,.5);flex:1}
-  .div-link{margin-top:6px;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--accent);transition:.2s}
-  .div-link:hover{gap:10px}
-  .div-link::after{content:'→'}
+  .hero { padding:6.5rem 0 4rem; text-align:center; position:relative; }
+  .hero .glow { position:absolute; inset:0; pointer-events:none;
+    background:radial-gradient(60% 50% at 50% 30%, rgba(120,60,255,.16), transparent 70%); }
+  .pill { display:inline-block; font-family:var(--display); font-size:.72rem; letter-spacing:.3em;
+    text-transform:uppercase; color:var(--gold); border:1px solid rgba(216,182,106,.4);
+    padding:.4em 1.1em; border-radius:999px; }
+  h1 { font-family:var(--display); font-size:clamp(2.3rem, 7vw, 4.4rem); line-height:1.04;
+    letter-spacing:-.02em; margin:1.1rem 0 1rem; }
+  .sub { color:var(--muted); font-size:clamp(1rem, 2.4vw, 1.15rem); max-width:38rem; margin:0 auto; }
+  .sub + .sub { margin-top:.8rem; }
+  .sub strong { color:var(--text); font-weight:600; }
+  .cta-row { display:flex; gap:.9rem; justify-content:center; flex-wrap:wrap; margin-top:2rem; }
+  .btn { display:inline-block; text-decoration:none; font-family:var(--display); font-weight:600;
+    font-size:.95rem; padding:.85em 1.8em; border-radius:12px; transition:transform .2s, box-shadow .2s, background .2s; }
+  .btn.primary { background:var(--violet); color:#14122b; }
+  .btn.primary:hover { transform:translateY(-2px); box-shadow:0 10px 30px rgba(150,110,255,.35); }
+  .btn.ghost { border:1px solid var(--line); color:var(--text); }
+  .btn.ghost:hover { border-color:rgba(255,255,255,.35); }
 
-  /* PITCH */
-  .pitch{padding:0 0 100px;text-align:center}
-  .pitch h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,4vw,42px);letter-spacing:-.025em}
-  .pitch p{color:rgba(255,255,255,.5);margin:14px auto 32px;max-width:560px;font-size:17px;line-height:1.6}
-  .pitch a.btn{display:inline-block}
+  /* three equal platform cards */
+  .platforms { padding:2rem 0 5rem; }
+  .platforms h2 { font-family:var(--display); font-size:clamp(1.6rem, 4vw, 2.4rem); text-align:center;
+    letter-spacing:-.01em; max-width:40rem; margin:0 auto 2.6rem; }
+  .grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:1.4rem; align-items:stretch; }
+  .card { position:relative; background:var(--panel); border:1px dashed rgba(150,120,255,.4);
+    outline:1px solid rgba(150,120,255,.12); outline-offset:5px; border-radius:20px;
+    padding:2.2rem 1.6rem 1.8rem; display:flex; flex-direction:column; }
+  .card .tag { position:absolute; top:-.7em; left:1.6rem; font-family:var(--display); font-size:.75rem;
+    letter-spacing:.5em; color:var(--violet); background:var(--panel); padding:0 .6em; }
+  .card h3 { font-family:var(--display); font-size:1.45rem; line-height:1.2; margin-bottom:.4rem; }
+  .card .url { color:var(--gold); font-size:.85rem; letter-spacing:.05em; margin-bottom:1rem; }
+  .card p { color:var(--muted); font-size:.95rem; }
+  .card ul { list-style:none; margin:1.1rem 0 0; display:grid; gap:.6rem; }
+  .card li { position:relative; padding-left:1.3rem; font-size:.93rem; color:var(--text); }
+  .card li::before { content:""; position:absolute; left:0; top:.55em; width:7px; height:7px;
+    border:1.5px solid var(--violet); }
+  .card .btn { margin-top:auto; align-self:flex-start; }
+  .card .spacer { flex:1; min-height:1.6rem; }
+  .card .callout { margin:0 0 1.1rem; padding:.75rem .9rem; border:1px solid rgba(216,182,106,.45);
+    border-radius:12px; background:rgba(216,182,106,.07); color:var(--gold); font-family:var(--display);
+    font-weight:600; font-size:.98rem; line-height:1.35; }
 
-  /* FOOTER */
-  footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 0}
-  .fnav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;font-size:13px;color:rgba(255,255,255,.38)}
-  .fnav a:hover{color:#fff}
-  .copyr{text-align:center;color:rgba(255,255,255,.24);font-size:12px;margin-top:20px}
+  .closing { padding:1rem 0 5.5rem; text-align:center; }
+  .closing h2 { font-family:var(--display); font-size:clamp(1.6rem, 4vw, 2.4rem); margin-bottom:.8rem; }
+  .closing .ask { color:var(--text); font-family:var(--display); font-size:1.15rem; margin-top:1.6rem; }
 
-  @media(max-width:600px){.div-grid{grid-template-columns:1fr}.hero{padding:72px 0 60px}.sub{font-size:16px}}
-</style>
-<style>
-  /* five-identity top bar (shared Calitoy network nav) */
-  .wrap.nav { flex-wrap: wrap; }
-  .identity-nav { display: flex; flex: 1 1 100%; max-width: none; gap: 0; margin: 0.4rem 0 0; }
-  .identity-nav a { flex: 1 1 0; text-align: center; text-decoration: none; white-space: nowrap;
-    color: rgba(255,255,255,0.62); font-family: 'Inter', -apple-system, sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.24em;
-    padding: 0.55rem 0.4rem; border-left: 1px solid rgba(255,255,255,0.05); transition: color 200ms, background 200ms; }
-  .identity-nav a:first-child { border-left: 0; }
-  .identity-nav a:hover { color: #d8b46a; background: rgba(216,182,106,0.06); }
-  .identity-nav a.active { color: #ff8a2a; background: rgba(255,138,42,0.10); box-shadow: inset 0 -2px 0 #ff8a2a; }
-  @media (max-width: 900px) { .identity-nav { max-width: none; width: 100%; margin-left: 0; } }
-  @media (max-width: 430px) { .identity-nav a { font-size: 0.58rem; letter-spacing: 0.14em; padding: 0.5rem 0.25rem; } }
-</style>
+  /* network links live at the bottom */
+  footer { flex-shrink:0; border-top:1px solid var(--line); background:#090a17; padding:2.2rem 0 2.6rem; margin-top:auto; }
+  .foot-label { font-family:var(--display); font-size:.68rem; letter-spacing:.4em; text-transform:uppercase;
+    color:var(--muted); text-align:center; margin-bottom:1.1rem; }
+  .foot-links { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem 1.6rem; }
+  .foot-links a { text-decoration:none; color:var(--muted); font-size:.92rem; transition:color .2s; }
+  .foot-links a:hover { color:var(--text); }
+  .foot-links a.media { color:var(--gold); }
+  .copyright { text-align:center; color:#5d5d7a; font-size:.8rem; margin-top:1.6rem; }
 
-<style id="calitoy-sitemenu">
-.site-menu-bar{position:sticky;top:0;z-index:900;background:rgba(8,9,18,0.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(216,182,106,0.18);}
-.site-menu-head{display:flex;align-items:center;gap:.6rem;max-width:1200px;margin:0 auto;padding:.32rem .9rem;}
-.menu-arrow{background:none;border:1px solid rgba(216,182,106,.35);color:#d8b46a;width:26px;height:26px;border-radius:7px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.7rem;transition:transform .25s ease, background .2s;flex:none;}
-.menu-arrow:hover{background:rgba(216,182,106,.12);}
-.site-menu-bar.collapsed .menu-arrow{transform:rotate(-90deg);}
-.menu-label{font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(228,196,116,.75);}
-.site-menu{display:flex;flex-wrap:nowrap;gap:0;margin-left:.4rem;overflow-x:auto;scrollbar-width:none;max-height:60px;transition:max-height .25s ease, opacity .2s;opacity:1;}
-.site-menu::-webkit-scrollbar{display:none;}
-.site-menu-bar.collapsed .site-menu{max-height:0;opacity:0;pointer-events:none;overflow:hidden;}
-.site-menu a{flex:none;color:rgba(255,255,255,.72);text-decoration:none;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;padding:.42rem .7rem;white-space:nowrap;border-left:1px solid rgba(216,182,106,.12);}
-.site-menu a:first-child{border-left:0;}
-.site-menu a:hover{color:#d8b46a;background:rgba(216,182,106,.06);}
-.site-menu a.active{color:#ff8a2a;box-shadow:inset 0 -2px 0 #ff8a2a;}
-@media (max-width:640px){.menu-label{display:none;}}
+  @media (max-width:960px) {
+    .grid { grid-template-columns:1fr; max-width:36rem; margin:0 auto; gap:2rem; }
+  }
+  @media (max-width:760px) {
+    .bar { height:3.1rem; }
+    .menu-btn { display:inline-flex; }
+    nav.top { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0;
+      background:rgba(11,13,28,.97); border-bottom:1px solid var(--line); }
+    header.open nav.top { display:flex; }
+    nav.top a { padding:.85rem 4vw; border-top:1px solid var(--line); }
+    .hero { padding:2.8rem 0 3rem; }
+  }
 </style>
 </head>
 <body>
 
-<header><div class="wrap nav">
-  <a href="https://agency.calitoy.com" class="brand">
-    <img src="assets/calitoy-creative-logo.png" alt="Calitoy Creative Agency">
-    <span>Creative Agency</span>
-  </a>
-  <a class="nav-link" href="https://calitoy.com">← calitoy.com</a>
-  <nav class="identity-nav" aria-label="The five identities"><a href="https://calitoy.org" class="active" aria-current="page">CREATIVE AGENCY</a><a href="https://xcalitoy.com">SONGWRITER</a><a href="https://josephcalitoy.com">CONSULTANT</a><a href="https://author.calitoy.com">AUTHOR</a></nav>
-</div></header>
-<div class="site-menu-bar" id="site-menu-bar"><div class="site-menu-head"><button class="menu-arrow" aria-expanded="true" aria-label="Hide menu">▼</button><span class="menu-label">Menu</span><nav class="site-menu" aria-label="Site menu"><a href="https://agency.calitoy.com">Agency</a><a href="https://content.calitoy.com">Content</a><a href="https://copy.calitoy.com">Copy</a><a href="https://casting.calitoy.com">Casting</a><a href="https://media.calitoy.com">Media</a><a href="https://clone.calitoy.com">Clone</a><a href="#shop">Buy Direct</a><a href="mailto:joseph@xcalitoy.com">Contact</a></nav></div></div>
-
-<section class="hero"><div class="glow"></div><div class="wrap">
-  <span class="pill">Calitoy Creative Agency</span>
-  <h1>The Full<br><span class="g">Creative Stack.</span></h1>
-  <p class="sub">Brand, content, copy, casting, media, and web — all six divisions built to move together. One agency. Every angle.</p>
-  <div class="cta-row">
-    <a href="mailto:joseph@xcalitoy.com" class="btn primary">Work With Us</a>
-    <a href="https://calitoy.com" class="btn ghost">← All Worlds</a>
+<header id="top">
+  <div class="bar">
+    <a class="win-btn" href="https://calitoy.com" aria-label="Back to the Calitoy window">
+      <span class="win-panes" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="win-word">CALITOY</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span></button>
+    <nav class="top" id="primary-nav" aria-label="Primary">
+      <a href="#core">Core</a>
+      <a href="#clone">Clone</a>
+      <a href="#stamp">Stamp</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-</div></section>
+</header>
 
-<section class="divisions"><div class="wrap">
-  <div class="section-label">The Six Divisions</div>
-  <div class="div-grid">
+<main>
+  <section class="hero"><div class="glow"></div>
+    <div class="wrap">
+      <span class="pill">Calitoy Creative Agency</span>
+      <h1>Ideas deserve an engine.</h1>
+      <p class="sub">Creative work, intelligent tools, and platforms built to help people move their ideas forward.</p>
+      <p class="sub">Meet the three platforms in the Calitoy ecosystem: <strong>CORE</strong>, <strong>CLONE</strong>, and <strong>STAMP</strong>.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#platforms">Explore the Platforms</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
 
-    <a class="div-card" href="https://creative.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">CR / 01</div>
-      <div class="div-name">Creative</div>
-      <div class="div-desc">Brand strategy, creative direction, screenwriting, and visual identity. The idea starts here.</div>
-      <span class="div-link">creative.calitoy.com</span>
-    </a>
+  <section class="platforms" id="platforms">
+    <div class="wrap">
+      <h2>Three platforms. Different purposes. One ecosystem.</h2>
+      <div class="grid">
 
-    <a class="div-card" href="https://content.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">CN / 02</div>
-      <div class="div-name">Content</div>
-      <div class="div-desc">SEO, content systems, and search-driven publishing. Built to rank and built to convert.</div>
-      <span class="div-link">content.calitoy.com</span>
-    </a>
+        <article class="card" id="core">
+          <span class="tag">[ CORE ]</span>
+          <h3>Your business, with a clearer view.</h3>
+          <div class="url">calitoycore.com</div>
+          <p>An executive operating platform that helps founders organize priorities, plan meaningful work, and make decisions with better context.</p>
+          <ul>
+            <li>Turn priorities into an operating plan.</li>
+            <li>Bring approved AI work and business context into one place.</li>
+            <li>Explore specialist support for work you want to delegate.</li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn primary" href="https://calitoycore.com/">Explore CORE</a>
+        </article>
 
-    <a class="div-card" href="https://copy.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">CP / 03</div>
-      <div class="div-name">Copy</div>
-      <div class="div-desc">Brand voice, copywriting, and conversion-first messaging. Words that actually work.</div>
-      <span class="div-link">copy.calitoy.com</span>
-    </a>
+        <article class="card" id="clone">
+          <span class="tag">[ CLONE ]</span>
+          <h3>Your digital twin, built with consent.</h3>
+          <div class="url">clone.calitoy.com</div>
+          <p class="callout">The Only Way to Guarantee You Have AI Chance in the Future</p>
+          <p>Designed for creators, entrepreneurs, and companies to extend their presence through an AI digital twin — while keeping identity and consent central.</p>
+          <ul>
+            <li>Create content using your consented likeness.</li>
+            <li>Power fan engagement, product updates, and brand communications.</li>
+            <li>Reference materials and generated content stay private to your account.</li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn primary" href="https://clone.calitoy.com/">Meet CLONE</a>
+        </article>
 
-    <a class="div-card" href="https://casting.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">CS / 04</div>
-      <div class="div-name">Casting</div>
-      <div class="div-desc">Talent sourcing, casting direction, and creative placements. Right people, right projects.</div>
-      <span class="div-link">casting.calitoy.com</span>
-    </a>
+        <article class="card" id="stamp">
+          <span class="tag">[ STAMP ]</span>
+          <h3>Build an online world around your music.</h3>
+          <div class="url">calitoy.com/stamp</div>
+          <p>Artist worlds, merchandise, and vinyl in one platform built for independent artists.</p>
+          <ul>
+            <li>An interactive artist world for your music.</li>
+            <li>Print-on-demand merchandise.</li>
+            <li>On-demand vinyl.</li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn primary" href="https://calitoy.com/stamp">Explore STAMP</a>
+        </article>
 
-    <a class="div-card" href="https://media.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">MD / 05</div>
-      <div class="div-name">Media</div>
-      <div class="div-desc">Media production, campaign strategy, and paid distribution. Reach built to scale.</div>
-      <span class="div-link">media.calitoy.com</span>
-    </a>
+      </div>
+    </div>
+  </section>
 
-    <a class="div-card" href="https://clone.calitoy.com" target="_blank" rel="noreferrer">
-      <div class="div-code">CL / 06</div>
-      <div class="div-name">Clone</div>
-      <div class="div-desc">Protect your image online. Use your Verified Self Clone to promote your business and sell your own products — with control over every use.</div>
-      <span class="div-link">clone.calitoy.com</span>
-    </a>
+  <section class="closing" id="contact">
+    <div class="wrap">
+      <h2>Built to move ideas forward.</h2>
+      <p class="sub">Whether you're building a business, expanding your creative presence, or creating a world around your music, there's a place to start.</p>
+      <p class="ask">Let's talk about what you're building.</p>
+      <div class="cta-row"><a class="btn primary" href="mailto:joseph@xcalitoy.com">Contact</a></div>
+    </div>
+  </section>
+</main>
 
-  </div>
-</div></section>
-
-
-<section class="shop"><div class="wrap">
-  <h2>Buy Direct</h2>
-  <p>Fixed-scope agency products with live Stripe checkout — no proposals, no waiting.</p>
-  <div class="shop-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.5rem;">
-    <a class="shop-card" href="https://buy.stripe.com/7sYaEQ8wl3dh2bk0oYcs80F" target="_blank" rel="noreferrer" style="display:block;padding:1.4rem;border:1px solid rgba(214,166,59,.25);border-radius:14px;background:linear-gradient(160deg,rgba(214,166,59,.08),rgba(8,9,18,.6));text-decoration:none;">
-      <div style="font-size:.6rem;letter-spacing:.3em;color:rgba(228,196,116,.85);text-transform:uppercase;margin-bottom:.4rem;">Identity</div>
-      <div style="font-weight:700;color:#fff;">Brand Identity Package</div>
-      <div style="color:#d6a63b;font-weight:800;font-size:1.3rem;margin:.4rem 0;">$7,500</div>
-      <div style="font-size:.78rem;color:rgba(255,255,255,.55);">Logo system, type, palette, brand guide</div>
-      <span style="display:inline-block;margin-top:.8rem;background:linear-gradient(92deg,#ff8a2a,#d6a63b);color:#fff;font-weight:700;font-size:.8rem;padding:.55rem 1.1rem;border-radius:999px;">Buy on Stripe ›</span>
-    </a>
-    <a class="shop-card" href="https://buy.stripe.com/7sYeV63c1dRV8zIc7Gcs80G" target="_blank" rel="noreferrer" style="display:block;padding:1.4rem;border:1px solid rgba(214,166,59,.25);border-radius:14px;background:linear-gradient(160deg,rgba(214,166,59,.08),rgba(8,9,18,.6));text-decoration:none;">
-      <div style="font-size:.6rem;letter-spacing:.3em;color:rgba(228,196,116,.85);text-transform:uppercase;margin-bottom:.4rem;">Web</div>
-      <div style="font-weight:700;color:#fff;">Website Design &amp; Build</div>
-      <div style="color:#d6a63b;font-weight:800;font-size:1.3rem;margin:.4rem 0;">$10,000</div>
-      <div style="font-size:.78rem;color:rgba(255,255,255,.55);">Full custom site, copy-to-launch</div>
-      <span style="display:inline-block;margin-top:.8rem;background:linear-gradient(92deg,#ff8a2a,#d6a63b);color:#fff;font-weight:700;font-size:.8rem;padding:.55rem 1.1rem;border-radius:999px;">Buy on Stripe ›</span>
-    </a>
-    <a class="shop-card" href="https://buy.stripe.com/bJe00c5k9aFJ8zI6Nmcs80H" target="_blank" rel="noreferrer" style="display:block;padding:1.4rem;border:1px solid rgba(214,166,59,.25);border-radius:14px;background:linear-gradient(160deg,rgba(214,166,59,.08),rgba(8,9,18,.6));text-decoration:none;">
-      <div style="font-size:.6rem;letter-spacing:.3em;color:rgba(228,196,116,.85);text-transform:uppercase;margin-bottom:.4rem;">Campaign</div>
-      <div style="font-weight:700;color:#fff;">Campaign Creative</div>
-      <div style="color:#d6a63b;font-weight:800;font-size:1.3rem;margin:.4rem 0;">$4,500</div>
-      <div style="font-size:.78rem;color:rgba(255,255,255,.55);">Key art + full asset kit, per campaign</div>
-      <span style="display:inline-block;margin-top:.8rem;background:linear-gradient(92deg,#ff8a2a,#d6a63b);color:#fff;font-weight:700;font-size:.8rem;padding:.55rem 1.1rem;border-radius:999px;">Buy on Stripe ›</span>
-    </a>
-    <a class="shop-card" href="https://buy.stripe.com/bJe5kwdQF9BFaHQb3Ccs80I" target="_blank" rel="noreferrer" style="display:block;padding:1.4rem;border:1px solid rgba(214,166,59,.25);border-radius:14px;background:linear-gradient(160deg,rgba(214,166,59,.08),rgba(8,9,18,.6));text-decoration:none;">
-      <div style="font-size:.6rem;letter-spacing:.3em;color:rgba(228,196,116,.85);text-transform:uppercase;margin-bottom:.4rem;">Retainer</div>
-      <div style="font-weight:700;color:#fff;">Social Media Management</div>
-      <div style="color:#d6a63b;font-weight:800;font-size:1.3rem;margin:.4rem 0;">$2,500<span style="font-size:.75rem;color:rgba(255,255,255,.6);">/mo</span></div>
-      <div style="font-size:.78rem;color:rgba(255,255,255,.55);">Content, scheduling, monthly report</div>
-      <span style="display:inline-block;margin-top:.8rem;background:linear-gradient(92deg,#ff8a2a,#d6a63b);color:#fff;font-weight:700;font-size:.8rem;padding:.55rem 1.1rem;border-radius:999px;">Buy on Stripe ›</span>
-    </a>
-  </div>
-</div></section>
-
-<section class="pitch"><div class="wrap">
-  <h2>Ready to build something?</h2>
-  <p>One message gets you in front of the full agency. Tell us what you're working on.</p>
-  <a href="mailto:joseph@xcalitoy.com" class="btn primary">Get in Touch</a>
-</div></section>
-
-<footer><div class="wrap">
-  <div class="fnav">
-    <a href="https://creative.calitoy.com">Creative</a>
-    <a href="https://content.calitoy.com">Content</a>
-    <a href="https://copy.calitoy.com">Copy</a>
+<footer>
+  <div class="foot-label">The Network</div>
+  <nav class="foot-links" aria-label="Network">
+    <a href="https://media.calitoy.com" class="media">Media</a>
     <a href="https://casting.calitoy.com">Casting</a>
-    <a href="https://media.calitoy.com">Media</a>
+    <a href="https://copy.calitoy.com">Copy</a>
+    <a href="https://creative.calitoy.com">Creative</a>
     <a href="https://clone.calitoy.com">Clone</a>
     <a href="https://calitoy.com">Calitoy.com</a>
-  </div>
-  <div class="copyr">© <span id="yr"></span> Calitoy Creative Agency</div>
-</div></footer>
+  </nav>
+  <div class="copyright">© <span id="yr">2026</span> Calitoy Creative Agency</div>
+</footer>
 
-<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
-
-<script id="calitoy-sitemenu-js">
-(function(){
-  document.addEventListener('click', function(e){
-    var bar = document.querySelector('.site-menu-bar');
-    if (!bar) return;
-    if (e.target.closest('.menu-arrow')) {
-      bar.classList.toggle('collapsed');
-      try { localStorage.setItem('calitoy-menu', bar.classList.contains('collapsed') ? 'c' : 'o'); } catch(_) {}
-    }
-  });
-  try {
-    var st = localStorage.getItem('calitoy-menu');
-    if (st === 'c') {
-      var bar = document.querySelector('.site-menu-bar');
-      if (bar) bar.classList.add('collapsed');
-    }
-  } catch(_) {}
-  var here = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.site-menu a').forEach(function(a){
-    var href = a.getAttribute('href') || '';
-    if (href === here) a.classList.add('active');
-  });
+<script>
+(function () {
+  var header = document.getElementById('top');
+  var btn = header.querySelector('.menu-btn');
+  function setOpen(open) {
+    header.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', function () { setOpen(!header.classList.contains('open')); });
+  header.querySelectorAll('nav.top a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  document.getElementById('yr').textContent = new Date().getFullYear();
 })();
 </script>
 </body>
