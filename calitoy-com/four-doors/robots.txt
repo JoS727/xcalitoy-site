@@ -406,13 +406,13 @@ Disallow: /
           <span class="card-desc">Fractional CTO & Digital Security Consultant — AI, product, and growth strategy for founders who need execution.</span>
           <span class="card-go">Work with Joseph <span class="arrow" aria-hidden="true">&rsaquo;</span></span>
         </a>
-        <a href="https://www.amazon.com/dp/B0HQ5KVQDW" class="card card-wide book-card" target="_blank" rel="noreferrer">
-          <img class="book-cover" src="/assets/pause-book-cover.jpg" alt="PAUSE. DON'T KILL YOURSELF — book cover" loading="lazy">
+        <a href="https://www.amazon.com/dp/B0HVJF54HW" class="card card-wide book-card" target="_blank" rel="noreferrer">
+          <img class="book-cover" src="https://author.calitoy.com/assets/newsie-illustrated-cover.jpg" alt="That Newsie Kid — book cover" loading="lazy">
           <span class="book-copy">
             <span class="card-kind">The Book</span>
-            <span class="card-name book-title">PAUSE. DON'T KILL YOURSELF</span>
-            <span class="book-sub"><em>727 Things You HAVE to Do First</em> — a checklist for staying alive (for now), by Joseph Calitoy.</span>
-            <span class="book-buy"><strong>Kindle $7.27</strong> · <strong>Paperback $17.27</strong></span>
+            <span class="card-name book-title">That Newsie Kid</span>
+            <span class="book-sub">Paper Past Forward by Joseph M. Calitoy</span>
+            <span class="book-buy">Illustrated edition</span>
             <span class="card-go">Get it on Amazon <span class="arrow" aria-hidden="true">&rsaquo;</span></span>
           </span>
         </a>

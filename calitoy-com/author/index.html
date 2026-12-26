@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>AUTHOR.CALITOY — The Books of Joseph Calitoy</title>
-  <meta name="description" content="Books by Joseph Calitoy — PAUSE. Don't Kill Yourself and everything from the desk next. Author.calitoy.com.">
+  <title>AUTHOR.CALITOY — That Newsie Kid and the books of Joseph Calitoy</title>
+  <meta name="description" content="Books by Joseph Calitoy — That Newsie Kid and works in development. Author.calitoy.com.">
   <meta name="theme-color" content="#080912">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://author.calitoy.com/">
@@ -51,14 +51,14 @@
     .book { display: flex; gap: 1rem; align-items: center; text-decoration: none; color: #fff; border-radius: 16px; padding: 1rem;
       border: 1px solid var(--line); background: var(--panel); transition: transform var(--t-hover) var(--e), border-color var(--t-hover) var(--e), box-shadow var(--t-hover) var(--e); }
     .book:hover { transform: translateY(-3px); border-color: rgba(255,138,42,0.55); box-shadow: 0 16px 40px -18px rgba(255,138,42,0.35); }
-    .book img { width: 118px; border-radius: 8px; flex: 0 0 auto; box-shadow: 0 14px 34px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,138,42,0.3); }
+    .book img { width: min(38%, 128px); height: auto; border-radius: 8px; flex: 0 0 auto; box-shadow: 0 14px 34px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,138,42,0.3); }
     .book-copy { display: flex; flex-direction: column; gap: 0.28rem; min-width: 0; }
     .book-kind { font-size: 0.6rem; letter-spacing: 0.34em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
     .book-name { font-family: var(--display); font-weight: 700; font-size: 1.02rem; }
     .book-sub { color: rgba(255,255,255,0.6); font-size: 0.82rem; }
     .book-buy { font-size: 0.8rem; color: rgba(228,196,116,0.95); }
     .book-go { margin-top: 0.2rem; font-size: 0.66rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--orange); }
-    .book-soon { opacity: 0.75; cursor: default; }
+    .book-soon { opacity: 0.75; cursor: pointer; }
     .book-soon:hover { transform: none; border-color: var(--line); box-shadow: none; }
     .strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.55rem; margin-top: 2.4rem; }
     @media (max-width: 760px) { .strip { grid-template-columns: repeat(3, 1fr); } }
@@ -78,6 +78,9 @@
     footer.site a { color: rgba(255,255,255,0.6); text-decoration: none; }
     footer.site a:hover { color: #fff; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .book, .id-tile, .id-tile img { transition: none !important; } }
+    .book-copy { overflow-wrap:anywhere; }
+    @media(min-width:900px) { .drafts { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:380px) { .book { padding: .75rem; gap:.75rem; } .book-kind { letter-spacing:.16em; } }
   </style>
 </head>
 <body>
@@ -98,60 +101,70 @@
     <section class="hero">
       <span class="eyebrow">The Author · Calitoy</span>
       <h1 class="wordmark">Author.Calitoy</h1>
-      <p class="tagline">One book down. <em>More coming off the desk.</em></p>
-      <p class="lede">PAUSE. Don't Kill Yourself — 727 Things You HAVE to Do First — is the first checklist for staying alive (for now). The next titles are already in the notebook. Every book lands here first.</p>
+      <p class="tagline">That Newsie Kid is live. <em>More coming off the desk.</em></p>
+      <p class="lede">A boy, a paper route, and the neighborhood that never forgets. Explore both editions of <strong>That Newsie Kid</strong> and see what’s on the writing desk.</p>
     </section>
 
     <h2 class="row-title"><span class="n">01</span> The Shelf</h2>
     <div class="books">
-      <a class="book" href="https://www.amazon.com/dp/B0HQ5KVQDW" target="_blank" rel="noreferrer">
-        <img src="https://calitoy.com/assets/pause-book-cover.jpg" alt="PAUSE. DON'T KILL YOURSELF — book cover" loading="lazy">
+      <a class="book" href="https://www.amazon.com/dp/B0HVJF54HW" target="_blank" rel="noopener noreferrer">
+        <img src="/assets/newsie-illustrated-cover.jpg" width="297" height="445" alt="That Newsie Kid, illustrated edition" fetchpriority="high">
         <span class="book-copy">
-          <span class="book-kind">Book One · Out Now</span>
-          <span class="book-name">PAUSE. DON'T KILL YOURSELF</span>
-          <span class="book-sub"><em>727 Things You HAVE to Do First</em> — a checklist for staying alive (for now).</span>
-          <span class="book-buy"><strong>Kindle $7.27</strong> · <strong>Paperback $17.27</strong></span>
-          <span class="book-go">Get it on Amazon ›</span>
+          <span class="book-kind">Illustrated</span>
+          <span class="book-name">THAT NEWSIE KID</span>
+          <span class="book-sub">Paper Past Forward</span>
+          <span class="book-buy">With 27 chapter illustrations</span>
+          <span class="book-go">View on Amazon ›</span>
         </span>
       </a>
-      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Wolf%20Moon" aria-disabled="true">
-        <img src="https://calitoy.com/assets/author-desk.jpg" alt="Wolf Moon — in editing" loading="lazy">
+      <a class="book" href="https://www.amazon.com/dp/B0HVDSYH9D" target="_blank" rel="noopener noreferrer">
+        <img src="/assets/newsie-pictureless-cover.jpg" width="200" height="320" alt="That Newsie Kid, pictureless edition">
         <span class="book-copy">
-          <span class="book-kind">Book Two · Editing Phase</span>
+          <span class="book-kind">Pictureless</span>
+          <span class="book-name">THAT NEWSIE KID</span>
+          <span class="book-sub">Paper Past Forward</span>
+          <span class="book-buy">Text-only edition</span>
+          <span class="book-go">View on Amazon ›</span>
+        </span>
+      </a>
+    </div>
+    <h2 class="row-title"><span class="n">02</span> On the desk</h2>
+    <div class="books drafts">
+      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Wolf%20Moon">
+        <span class="book-copy">
+          <span class="book-kind">Editing</span>
           <span class="book-name">WOLF MOON</span>
-          <span class="book-sub">2026 release — now deep in the edit. Mailing list reads it first.</span>
+          <span class="book-sub">Now in editing. Mailing list reads it first.</span>
           <span class="book-buy"><strong>Join the list</strong> → books@calitoy.com</span>
           <span class="book-go">First chapter for list members ›</span>
         </span>
       </a>
-      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Spider" aria-disabled="true">
-        <img src="https://calitoy.com/assets/author-desk.jpg" alt="Spider — on the desk" loading="lazy">
+      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Spider">
         <span class="book-copy">
-          <span class="book-kind">Book Three · 2026 / 2027 Release</span>
+          <span class="book-kind">In development</span>
           <span class="book-name">SPIDER</span>
           <span class="book-sub">Drafted — moves into editing after Wolf Moon ships.</span>
           <span class="book-go">Follow the desk ›</span>
         </span>
       </a>
-      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Reaching%20the%20Bottom" aria-disabled="true">
-        <img src="https://calitoy.com/assets/author-desk.jpg" alt="Reaching the Bottom — on the desk" loading="lazy">
+      <a class="book book-soon" href="mailto:books@calitoy.com?subject=Reaching%20the%20Bottom">
         <span class="book-copy">
-          <span class="book-kind">Book Four · 2026 / 2027 Release</span>
+          <span class="book-kind">In development</span>
           <span class="book-name">REACHING THE BOTTOM</span>
-          <span class="book-sub">Scripted and scripted — queues behind Spider for its edit.</span>
+          <span class="book-sub">Scripted — queues behind Spider for its edit.</span>
           <span class="book-buy"><strong>Join the list</strong> → books@calitoy.com</span>
           <span class="book-go">Release updates for list members ›</span>
         </span>
       </a>
     </div>
 
-    <h2 class="row-title"><span class="n">02</span> The Five Doors</h2>
+    <h2 class="row-title"><span class="n">03</span> The Five Doors</h2>
     <div class="strip">
-      <a class="id-tile" href="https://calitoy.org"><img id="id-1" alt="Agency"><figcaption>AGENCY</figcaption></a>
-      <a class="id-tile" href="https://xcalitoy.com"><img id="id-2" alt="Songwriter"><figcaption>SONGWRITER</figcaption></a>
-      <a class="id-tile" href="https://josephcalitoy.com"><img id="id-3" alt="Consultant"><figcaption>CONSULTANT</figcaption></a>
-      <a class="id-tile" href="https://author.calitoy.com" aria-current="page"><img id="id-4" alt="Author"><figcaption>AUTHOR</figcaption></a>
-      <a class="id-tile" href="https://art.calitoy.com"><img id="id-5" alt="Artist"><figcaption>ARTIST</figcaption></a>
+      <a class="id-tile" href="https://calitoy.org"><img src="/assets/id-agency.jpg" loading="lazy" alt="Agency"><figcaption>AGENCY</figcaption></a>
+      <a class="id-tile" href="https://xcalitoy.com"><img src="/assets/id-songwriter.jpg" loading="lazy" alt="Songwriter"><figcaption>SONGWRITER</figcaption></a>
+      <a class="id-tile" href="https://josephcalitoy.com"><img src="/assets/id-consultant.jpg" loading="lazy" alt="Consultant"><figcaption>CONSULTANT</figcaption></a>
+      <a class="id-tile" href="https://author.calitoy.com" aria-current="page"><img src="/assets/id-author.jpg" loading="lazy" alt="Author"><figcaption>AUTHOR</figcaption></a>
+      <a class="id-tile" href="https://art.calitoy.com"><img src="/assets/hero-five-identities-mobile.jpg" loading="lazy" alt="Artist"><figcaption>ARTIST</figcaption></a>
     </div>
     <p class="hint">Part of the <a href="https://calitoy.com">Calitoy</a> five-identity network.</p>
   </main>
@@ -161,21 +174,6 @@
       <span><a href="https://calitoy.com">Hub</a> · <a href="https://calitoycore.com">Core</a> · <a href="https://art.calitoy.com">Art</a></span>
     </div>
   </footer>
-  <script>
-    // Each tile lights up its identity image from the hub assets
-    (function () {
-      var map = {
-        "id-1": ["https://calitoy.com/assets/id-agency.jpg", "https://calitoy.com/assets/hero-five-identities-mobile.jpg"],
-        "id-2": ["https://calitoy.com/assets/id-songwriter.jpg", "https://calitoy.com/assets/hero-five-identities-mobile.jpg"],
-        "id-3": ["https://calitoy.com/assets/id-consultant.jpg", "https://calitoy.com/assets/hero-five-identities-mobile.jpg"],
-        "id-4": ["https://calitoy.com/assets/id-author.jpg", "https://calitoy.com/assets/hero-five-identities-mobile.jpg"],
-        "id-5": ["https://calitoy.com/assets/id-artist.jpg", "https://calitoy.com/assets/hero-five-identities-mobile.jpg"]
-      };
-      for (var id in map) {
-        var img = document.getElementById(id);
-        if (img) { img.src = map[id][0]; img.onerror = (function (fb) { return function () { this.onerror = null; this.src = fb; }; })(map[id][1]); }
-      }
-    })();
-  </script>
+
 </body>
 </html>
